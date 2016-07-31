@@ -7,7 +7,7 @@ By clicking on it plugin's main menu with most common tasks will be shown:
 
 ![Main Menu](http://katpyxa.info/software/DoM/DoM_main_menu.png)
 
-Typical workflow is following: open your image/movie with single molecules and start with [[Detect Molecules]] option. Plugin will detect and fit particles on image and compile results in [[Results table]] that will be shown in the end of the detection\analysis.
+Typical workflow is following: first open your image/movie with single molecules in ImageJ and start with [[Detect Molecules]] option. Plugin will detect and fit particles on image and compile results in [[Results table]] that will be shown in the end of the detection\analysis.
 
 To build superresolution image use [[Reconstruct Image]] menu. It will render all detected localizations using [[Results table]]. The last one is usual ImageJ table and can be stored as tab-separated values, saved, loaded, modified, etc.
 
