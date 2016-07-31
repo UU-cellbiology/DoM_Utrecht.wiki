@@ -6,7 +6,7 @@ This is [open-source](http://www.gnu.org/licenses/gpl.html) [ImageJ](http://rsbw
 
 ### Main pages of Wiki to start with:
 * **[[How to install plugin]]**
-* **[[How to use plugin (Main menus)]]**
+* **[[How to use plugin (Main menu)]]**
 * **[[Results table]]**
 
 ***
