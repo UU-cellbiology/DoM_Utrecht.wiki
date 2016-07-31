@@ -2,7 +2,7 @@ This is main analysis module detecting and fitting of [2D Gaussian](https://en.w
 
 ![Detect Particles window](http://katpyxa.info/software/DoM/DoM_Detect_Particles.png)
 
-Detection will be performed on all image, **unless some ROI is chosen**. In this case only particles within this ROI would be added to [[Results table]].
+Detection will be performed on whole image, **unless some ROI is chosen** in ImageJ. In this case only particles inside this ROI would be reported in [[Results table]].
 
 Plugin uses [Levenberg–Marquardt](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm) algorithm to fit [2D Gaussian](https://en.wikipedia.org/wiki/Gaussian_function#Two-dimensional_Gaussian_function) with offset, minimizing the sum of [least squares](https://en.wikipedia.org/wiki/Least_squares).
 
