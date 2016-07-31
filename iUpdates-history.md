@@ -9,11 +9,14 @@ first release! many internal and external changes:
 - Shift between intermediate reconstructions in Drift Correction now in nm too;
 - Drift correction cross-correlation calculation is now normalized and some minor boundary issues are fixed;
 - new option to specify pixel size Drift correction intermediate reconstructions (before it was always with average localization precision);
-- render options of intermediate reconstructions are picked up from the last call of "Reconstruct" function;
+- in Drift Correction render options of intermediate reconstructions are picked up from the last call of "Reconstruct" function and displayed in parameters window;
 - Drift correction results now can by applied to Results table;
 - Drift correction results can be saved and later loaded and applied to Results table;
+- fitting speed is increased even more by adding additional constrain for convergence (error relative increase);
+- GPU is temporarily disabled to update for new format Results table later; 
 - minor bug in calculation of Integrated Intensity is fixed;
 - minor bug in Reconstruction is fixed (precision round -> ceil);
+- Load Particles and Save Particles functions are re-written for reverse compatibility with previous versions;
 
 ## 0.9.2
 - major revision by Jalmar and Jens, implementing GPU support
