@@ -1,10 +1,12 @@
 # Detect Particles
 
-This is main analysis module detecting and fitting Gaussian shaped spots on image. It has following parameters:
+This is main analysis module detecting and fitting of [2D Gaussian](https://en.wikipedia.org/wiki/Gaussian_function#Two-dimensional_Gaussian_function) shaped spots on image. It has following parameters:
 
 ![Detect Particles window](http://katpyxa.info/software/DoM/DoM_Detect_Particles.png)
 
 Detection will be performed on all image, **unless some ROI is chosen**. In this case only particles within this ROI would be added to [[Results table]].
+
+Plugin uses [Levenberg–Marquardt](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm) algorithm to fit [2D Gaussian](https://en.wikipedia.org/wiki/Gaussian_function#Two-dimensional_Gaussian_function) with offset, minimizing the sum of [least squares](https://en.wikipedia.org/wiki/Least_squares).
 
 ### Task
 Specifies what kind of job plugin should perform:
@@ -18,5 +20,8 @@ Estimated standard deviation of Gaussian in X and Y of [Point Spread Function (P
 ### Pixel size
 Physical dimension of one pixel in nanometers. Very important parameter, since all measurement are calculated using this scale. Check magnification/camera pixel size of your setup or use imaging of microscopic rulers to get this value.
 
+### Number of parallel threads
+In short, this parameter defines how much memory plugin will occupy for its analysis. Specifically, if there is a stack of images, at every moment of time it will load to RAM and simultaneously process no more than this number of images from the stack. Use small numbers if you have little memory available (50-100 for 512Mb) and large if there is a lot of RAM (1000 for 1-10 GB). Easy to figure out its value empirically. But here is a real example for hard numbers, as illustration. Assume you have stack of N=10000 images that are 16-bit and have width W=200 and height H=300 pixels. Total size of this image = 10000*200*300*16 bits or 10000*200*300*2 bytes, i.e. ~1.2Gb. If the number of threads is equal to 100 then plugin will occupy 100*200*300*2 ~ 12 Mb of memory. Actually, it must by multiplied by factor of 3 (since it reserves more for analysis), so it would be 36 Mb of RAM.
 
-
+### Number of fitting iterations
+Defines maximum number of iterations performed during fitting of 2D Gaussian to the shape of individual molecule. From our experience most of fittings converge in about 6 iterations. It the quality of fit good enough, plugin will stop earlier and report final number in [[Results table]]. This is number of iterations in [Levenberg–Marquardt](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm) algorithm mentioned above.
