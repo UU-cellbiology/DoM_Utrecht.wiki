@@ -2,15 +2,24 @@
 
 <img src="http://katpyxa.info/software/DoM_logo.png" align="right" style="padding:100px"/> This is [open-source](http://www.gnu.org/licenses/gpl.html) [ImageJ](http://rsbweb.nih.gov/ij/) plugin for analysis of single molecule microscopy images (superrsolution PALM/STORM, etc).
 
-***
 
 ### Main pages of Wiki to start with:
 * **[[How to install plugin]]**
 * **[[How to use plugin (Main menu)]]**
 * **[[Results table]]**
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
 ***
 
+    
 Developed in [Cell Biology group](http://cellbiology.science.uu.nl/) of Utrecht University.  
 Check out [[Updates history]]. Full description and User Manual are under development.    
 <a href="mailto:katpyxa@gmail.com">E-mail</a> for any questions.
