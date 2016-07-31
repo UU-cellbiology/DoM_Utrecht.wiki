@@ -1,7 +1,13 @@
 Welcome to the DoM_Utrecht wiki!
 
-This is an open-source software for localization microscopy. 
+This is [http://www.gnu.org/licenses/gpl.html open-source] [http://rsbweb.nih.gov/ij/ ImageJ] plugin for analysis of single molecule microscopy images (superrsolution PALM/STORM, etc).
+
+<br />
+* '''[[How to install plugin]]'''
+* '''[[How to use plugin (Main menus)]]'''
 
 
- Developed in [Cell Biology group](http://www.cellbiology.nl/) of Utrecht University.  
-Check out [updates history](https://github.com/ekatrukha/DoM_Utrecht/wiki/Updates-history). Full description and User Manual are under development.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~<br />
+Developed in [http://cellbiology.science.uu.nl/ Cell Biology group] of Utrecht University.<br />  
+Check out [[Updates history]]. Full description and User Manual are under development.<br />   
+<a href="mailto:katpyxa@gmail.com">E-mail</a> for any questions.
