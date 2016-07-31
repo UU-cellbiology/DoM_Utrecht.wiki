@@ -11,6 +11,6 @@ This is [open-source](http://www.gnu.org/licenses/gpl.html) [ImageJ](http://rsbw
 
 ***
 
-Developed in [http://cellbiology.science.uu.nl/ Cell Biology group] of Utrecht University.<br />  
+Developed in [Cell Biology group](http://cellbiology.science.uu.nl/) of Utrecht University.<br />  
 Check out [[Updates history]]. Full description and User Manual are under development.<br />   
 <a href="mailto:katpyxa@gmail.com">E-mail</a> for any questions.
