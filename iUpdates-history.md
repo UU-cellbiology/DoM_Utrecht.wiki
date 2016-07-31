@@ -1,0 +1,35 @@
+## 1.0.0
+first release! many internal and external changes:
+- column sequence is changed in Results table (reason for version increase), new columns added (errors for SDX,SDY,etc), chi_square is now Rsquared of fit;
+- the same happened with dialogues, most parameters now in nm (apart from SD of PSF, still in pixels for convenience);
+- almost all results now in nm units, not pixels! (localization error, SD, etc) check new columns titles;
+- added detailed and extensive logging for all analysis/reconstruction parameters displayed in ImageJ Log window. Good for keeping tabs;
+- "average consecutive localizations" in "Reconstruct" menu now can update results table with new weighted values from averaging;
+- Drift correction is now a separate menu item;
+- Shift between intermediate reconstructions in Drift Correction now in nm too;
+- Drift correction cross-correlation calculation is now normalized and some minor boundary issues are fixed;
+- new option to specify pixel size Drift correction intermediate reconstructions (before it was always with average localization precision);
+- render options of intermediate reconstructions are picked up from the last call of "Reconstruct" function;
+- Drift correction results now can by applied to Results table;
+- Drift correction results can be saved and later loaded and applied to Results table;
+- minor bug in calculation of Integrated Intensity is fixed;
+- minor bug in Reconstruction is fixed (precision round -> ceil);
+
+## 0.9.2
+- major revision by Jalmar and Jens, implementing GPU support
+
+## 0.2.4
+- added automatic image width and height estimation (max X and Y) in the Reconstruction;
+- fixed exception handling during fitting (error with inverse matrix). Some detected spots occasionally were lost because of it;
+- fixed some names in the Reconstruction dialog (again). Still this version should be compatible with script;
+- in Results table generated after linking I've substituted column 'mark last detections' for 'reverse number of a particle in track' column. It seems to be much more general and universal solution;
+- fixed displaying particles at 'Linking'. Now particles could be shown separately without tracks (before it was only together).
+
+## 0.2.3
+- another fix in linking of tracks, now indeed the closest detected particle is used (Eugene);
+- another fix in names of fields in "Reconstruction" module (Bas).
+
+## 0.2.0
+- fixed names of fields and interface of the "Reconstruction" module. Now it is possible to call it correctly from a macro;
+- fixed linking of tracks, especially frame's gaps handling;
+- added export of tracks to [MTrackJ](http://www.imagescience.org/meijering/software/mtrackj/);
