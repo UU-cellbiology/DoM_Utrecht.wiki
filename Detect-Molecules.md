@@ -1,5 +1,3 @@
-# Detect Particles
-
 This is main analysis module detecting and fitting of [2D Gaussian](https://en.wikipedia.org/wiki/Gaussian_function#Two-dimensional_Gaussian_function) shaped spots on image. It has following parameters:
 
 ![Detect Particles window](http://katpyxa.info/software/DoM/DoM_Detect_Particles.png)
