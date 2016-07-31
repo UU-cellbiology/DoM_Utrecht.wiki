@@ -5,6 +5,7 @@ first release! many internal and external changes:
 - almost all results now in nm units, not pixels! (localization error, SD, etc) check new columns titles;
 - added detailed and extensive logging for all analysis/reconstruction parameters displayed in ImageJ Log window. Good for keeping tabs;
 - "average consecutive localizations" in "Reconstruct" menu now can update results table with new weighted values from averaging;
+- final render of "Reconstruct Image" now is in 32-bit mode. Meaning that each particle integrated intensity is equal exactly to 1, i.e. total integrated intensity of image is equal to total number of particles;
 - Drift correction is now a separate menu item;
 - Shift between intermediate reconstructions in Drift Correction now in nm too;
 - Drift correction cross-correlation calculation is now normalized and some minor boundary issues are fixed;
