@@ -1,6 +1,6 @@
 **Welcome to the DoM_Utrecht wiki!**
 
-This is [open-source](http://www.gnu.org/licenses/gpl.html) [ImageJ](http://rsbweb.nih.gov/ij/) plugin for analysis of single molecule microscopy images (superrsolution PALM/STORM, etc).
+<img src="http://katpyxa.info/software/DoM_logo.png" align="right" style="padding:100px"/> This is [open-source](http://www.gnu.org/licenses/gpl.html) [ImageJ](http://rsbweb.nih.gov/ij/) plugin for analysis of single molecule microscopy images (superrsolution PALM/STORM, etc).
 
 ***
 
