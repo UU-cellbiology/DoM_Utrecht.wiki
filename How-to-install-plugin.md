@@ -1,4 +1,4 @@
-To use this plugin you will need to install [ImageJ](http://rsbweb.nih.gov/ij/download.html) or [Fiji](http://fiji.sc/Installation) on your computer first.
+To use this plugin you would need to install [ImageJ](http://rsbweb.nih.gov/ij/download.html) or [Fiji](http://fiji.sc/Installation) on your computer first.
 
 After you're finished with it to install plugin itself, just download these files:
  
