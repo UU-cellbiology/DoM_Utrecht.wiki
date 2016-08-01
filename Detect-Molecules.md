@@ -28,4 +28,4 @@ Defines maximum number of iterations performed during fitting of 2D Gaussian to 
 Adds round circles on top of detected particles to the [overlay](https://imagej.nih.gov/ij/docs/guide/146-11.html) of analyzed image. Circle's color is green for "true positives" and red for "false positives". For big image stacks can be quite consuming for the memory, reserving some extra for displaying of overlay.
 
 ### Ignore false positives
-With this option checked, all "false positives" particles are ignored and not added to Results table.
+With this option checked, all ["false positives"](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#false_positive) particles are ignored and not added to Results table.
