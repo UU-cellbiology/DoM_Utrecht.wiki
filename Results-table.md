@@ -46,3 +46,15 @@ Estimation of Signal-to-Noise ratio for the specific particle. It is defined as 
 R2 or R squared or [coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination), parameter from 0 to 1, describing "goodness of fit". The larger the value, the better the fit.
 ### Iterations_fit
 Final number of iterations calculated during fitting.
+
+***
+
+After usage of [[Link Particles]] module to create tracks, additional columns are added to table:
+### Track_ID
+Unique number of track
+### Particle_ID
+Number of particle in the specific track
+### Track_Length
+Total number of particles in tracks (not frames!)
+### Reverse_numbering
+Particle_ID value counted in reverse: from track's end to beginning
