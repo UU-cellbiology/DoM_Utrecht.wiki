@@ -41,7 +41,7 @@ This parameter is nominal, it marks particles deviating from expected shape. If 
 ### IntegratedInt
 Integrated intensity of particles with subtracted noise. Fitting is NOT used for calculation of this parameter. It is a sum of all pixels intensity in the square around spot, minus average background value estimated from the pixels at the perimeter of the square. The size of the square is equal to 3 times SD of PSF.
 ### SNR
-Estimation of Signal-to-Noise ratio for the specific particle. It is defined as _Signal_ value divided by _Noise_. If the fitting is successful then the _Signal_ is equal to [Amplitude fit](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#amplitude_fit) parameter. If not, it is equal to the maximum intensity value of the square around spot minus average value of background. Average background value is calculated using border of the square with size of 3 times SD of PSD. Standard deviation of the background pixels gives _Noise_ value.
+Estimation of Signal-to-Noise ratio for the specific particle. It is defined as _Signal_ value divided by _Noise_. If the fitting is successful then the _Signal_ is equal to [Amplitude fit](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#amplitude_fit) parameter. If not, it is equal to the maximum intensity value of the square around spot minus average value of background. Average background value is calculated using border of the square with size of 3 times SD of PSD. Standard deviation of background pixels gives _Noise_ value.
 ### R2_fit
 R2 or R squared or [coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination), parameter from 0 to 1, describing "goodness of fit". The larger the value, the better the fit.
 ### Iterations_fit
