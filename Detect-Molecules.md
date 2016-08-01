@@ -25,7 +25,8 @@ In short, this parameter defines how much memory plugin will occupy for its anal
 Defines maximum number of iterations performed during fitting of 2D Gaussian to the shape of individual molecule. From our experience most of fittings converge in about 6 iterations. If the quality of a fit is good enough, the plugin will stop earlier and report final numbers in [[Results table]]. Specifically, this parameter is the number of iterations in [Levenberg–Marquardt](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm) algorithm mentioned above.
 
 ### Mark detected particles in overlay
-Adds round circles on top of detected particles to the [overlay](https://imagej.nih.gov/ij/docs/guide/146-11.html) of analyzed image. Circle's color is green for "true positives" and red for "false positives". For big image stacks can be quite consuming for the memory, reserving some extra for displaying of overlay.
+Adds round circles on top of detected particles to the [overlay](https://imagej.nih.gov/ij/docs/guide/146-11.html) of analyzed image. Circle's color is green for "true positives" and red for ["false positives"](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#false_positive). For big image stacks can be quite consuming for the memory, reserving some extra for displaying of overlay.
+![example of overlay marks](http://katpyxa.info/software/DoM/DoM_FP_overlay.png)
 
 ### Ignore false positives
 With this option checked, all ["false positives"](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#false_positive) particles are ignored and not added to Results table.
