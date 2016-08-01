@@ -37,7 +37,7 @@ Standard deviation of fitted [2D Gaussian](https://en.wikipedia.org/wiki/Gaussia
 ### SD_Y_error(nm)
 Error of fit for SD_X parameter in nanometers.
 ### False_positive
-This parameter is nominal, it marks particles deviating from expected shape. If fitted [standard deviation](#sd_x_nm) of particle in X or Y deviates by 30% from the value of [SD of PSF](https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules#psf-standard-deviation) specified in "Detection Particles", it is marked as 1 (i.e. false positive). Otherwise the value is 0.
+This parameter is nominal, it marks particles deviating from expected shape. If fitted [standard deviation](#sd_x_nm) of particle in X or Y deviates by 30% from the value of [SD of PSF](https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules#psf-standard-deviation) specified in "Detection Particles", it is marked as 1 (i.e. false positive). Otherwise the value is 0, i.e. "true positive".
 ### IntegratedInt
 Integrated intensity of particles with subtracted noise. Fitting is NOT used for calculation of this parameter. It is a sum of all pixels intensity in the square around spot, minus average background value estimated from the pixels at the perimeter of the square. The size of the square is equal to 3 times SD of PSF.
 ### SNR
