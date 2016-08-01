@@ -22,6 +22,12 @@ And press _Fit_ button. New window should appear displaying good fitting of Gaus
 
 ![fitting results](http://katpyxa.info/software/DoM/DoM_SD_PSF5_fitter.png)
 
-If the fitting did not converge or looks bad, try using shorter or longer Line ROI.
+If the fitting did not converge or looks bad, try repeating above steps using shorter or longer Line ROI.
 
 The estimated SD of PSF parameter that is needed is **d** (in this specific example d=1.96219). You can use its value for (Detection settings)[https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules#psf-standard-deviation].
+
+***
+
+Ok, what about more precise estimation using DoM plugin?
+
+f
