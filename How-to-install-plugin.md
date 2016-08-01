@@ -1,6 +1,6 @@
 To use this plugin you would need to install [ImageJ](http://rsbweb.nih.gov/ij/download.html) or [Fiji](http://fiji.sc/Installation) on your computer first.
 
-After you're finished with it to install plugin itself, just download these files:
+To install plugin itself, download these files:
  
 1. the [latest version of DoM](https://github.com/ekatrukha/DoM_Utrecht/blob/master/rel/DoM_GPU-1.0.0-RELEASE.jar?raw=true) **and** 
 2. [jaolho library](https://github.com/ekatrukha/DoM_Utrecht/blob/master/rel/jaolho.jar?raw=true) **and** 
