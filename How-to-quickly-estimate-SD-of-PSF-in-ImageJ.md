@@ -28,6 +28,6 @@ The estimated SD of PSF parameter that is needed is **d** (in this specific exam
 
 ***
 
-Ok, what about more precise estimation using DoM plugin?
+**Ok, what about a bit more precise estimation using DoM plugin?**
 
-f
+Yes, it is possible. Just analyze some image/stack with a lot of single molecules using [[Detect Molecules]] and go to [[Results table]]. Right click on any title of column and press "_Distribution..._". Choose _Parameter:_ [**SD_X_nm**](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#sd_x_nm) and pick average or mode value displayed. Since it is in nanometers, you would need to convert it back to pixels using [pixel size](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#sd_x_nm) of your microscopy setup.
