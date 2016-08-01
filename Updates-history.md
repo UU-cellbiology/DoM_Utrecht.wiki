@@ -1,19 +1,20 @@
 ## 1.0.0
 first release! many internal and external changes:
-- column sequence is changed in Results table (reason for version increase), new columns added (errors for SDX,SDY,etc), chi_square is now Rsquared of fit;
-- the same happened with dialogues, most parameters now in nm (apart from SD of PSF, still in pixels for convenience);
+- sequence of columns is changed in Results table (reason for version increase), new columns added (errors for SDX,SDY,etc), chi_square is now Rsquared of fit;
 - almost all results now in nm units, not pixels! (localization error, SD, etc) check new columns titles;
+- the same happened with dialogues, most parameters now in nm (apart from SD of PSF, still in pixels for convenience);
 - added detailed and extensive logging for all analysis/reconstruction parameters displayed in ImageJ Log window. Good for keeping tabs;
 - "average consecutive localizations" in "Reconstruct" menu now can update results table with new weighted values from averaging;
 - final render of "Reconstruct Image" now is in 32-bit mode. Meaning that each particle integrated intensity is equal exactly to 1, i.e. total integrated intensity of image is equal to total number of particles;
+- fitting speed is increased even more by adding additional constrain for convergence (error relative increase);
+- if ROI is selected before "Detect Particles" start, plugin will report/show only particle inside this ROI;
 - Drift correction is now a separate menu item;
 - Shift between intermediate reconstructions in Drift Correction now in nm too;
 - Drift correction cross-correlation calculation is now normalized and some minor boundary issues are fixed;
-- new option to specify pixel size Drift correction intermediate reconstructions (before it was always with average localization precision);
+- new option to specify pixel size Drift correction intermediate reconstructions (before it was always with average localization precision), it should increase speed of Drift correction;
 - in Drift Correction render options of intermediate reconstructions are picked up from the last call of "Reconstruct" function and displayed in parameters window;
 - Drift correction results now can by applied to Results table;
 - Drift correction results can be saved and later loaded and applied to Results table;
-- fitting speed is increased even more by adding additional constrain for convergence (error relative increase);
 - GPU is temporarily disabled to update for new format Results table later; 
 - minor bug in calculation of Integrated Intensity is fixed;
 - minor bug in Reconstruction is fixed (precision round -> ceil);
