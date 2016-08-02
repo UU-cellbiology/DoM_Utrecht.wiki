@@ -24,7 +24,7 @@ And press _Fit_ button. New window should appear displaying good fitting of Gaus
 
 If the fitting did not converge or looks bad, try repeating above steps using shorter or longer Line ROI.
 
-The estimated SD of PSF parameter that is needed is **d** (in this specific example d=1.96219). You can use its value for (Detection settings)[https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules#psf-standard-deviation].
+The estimated SD of PSF parameter that is needed is **d** (in this specific example d=1.96219). You can use its value for [Detection settings](https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules#psf-standard-deviation).
 
 ***
 
