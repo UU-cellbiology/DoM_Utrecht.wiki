@@ -13,7 +13,7 @@ To build superresolution image use [[Reconstruct Image]] menu. It will render al
 
 [[Drift Correction]] module will use cross-correlation function to correct for possible drift of microscope's stage during acquisition. It can be stored and loaded later using [[Load and Apply Drift Correction]] menu.
 
-[[Link Particles]] function will use detection results to construct tracks from particles' localization at different frames. These results can be used to [[load/save your tracks|MTrackJ export import]] in [MTrackJ](http://www.imagescience.org/meijering/software/mtrackj/) plugin format for further editing.
+[[Link Particles to Tracks]] function will use detection results to construct tracks from particles' localization at different frames. These results can be used to [[load/save your tracks|MTrackJ export import]] in [MTrackJ](http://www.imagescience.org/meijering/software/mtrackj/) plugin format for further editing.
 
 [[Sort Results]] will sort columns of [[Results table]] in ascending or descending order (I'm surprised ImageJ cannot do it on its own).
 
@@ -26,5 +26,5 @@ Last two menus "Load" and "Save" particles in "old DoM format" intended for reve
 * **[[Results table]]** 
 * **[[Drift Correction]]** 
 * **[[Load and Apply Drift Correction]]** 
-* **[[Link Particles]]** 
+* **[[Link Particles to Tracks]]** 
 * **[[MTrackJ export import]]** 
