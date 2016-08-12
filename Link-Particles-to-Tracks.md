@@ -21,7 +21,7 @@ allows particle to "disappear" (or overcome missed detection) for specified numb
 ### Display tracks in overlay?
 adds randomly color-coded visualization of assembled tracks to the overlay of image. Requires original image stack to be open.
 
-## Show detected particles?
+### Show detected particles?
 adds to overlay circles around detections used in linking. Requires original image stack to be open. It can be handy to quickly show detections without calling for [[Detect Molecules]] again.
 
 ***
