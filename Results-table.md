@@ -49,7 +49,7 @@ Final number of iterations calculated during fitting.
 
 ***
 
-After usage of [[Link Particles]] module to create tracks, additional columns are added to table:
+After usage of [[Link Particles to Tracks]] module to create tracks, additional columns are added to table:
 ### Track_ID
 Unique number of track
 ### Particle_ID
