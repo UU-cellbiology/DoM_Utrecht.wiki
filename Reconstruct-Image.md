@@ -51,7 +51,8 @@ option is used to "bin" together multiple frames of photoactivation event for si
 
 Rendered values of [X_loc_error(nm)](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#x_loc_errornm) and [Y_loc_error(nm)](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#y_loc_errornm) are recalculated according to [propagation of error](https://en.wikipedia.org/wiki/Propagation_of_uncertainty) principle/formula.
 
-The weighted average procedure happens with mean values and errors of [Z_(nm)](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#z_nm), [Amplitude_fit](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#amplitude_fit), [BGfit](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#bgfit), [SD_X_(nm)](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#sd_x_nm), [SD_Y_(nm)](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#sd_y_nm). [Frame_Number](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#frame_number) and [False_positive](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#false_positive) are simply averaged and rounded.
+The weighted average procedure happens with mean values and errors of [Z_(nm)](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#z_nm), [Amplitude_fit](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#amplitude_fit), [BGfit](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#bgfit), [SD_X_(nm)](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#sd_x_nm), [SD_Y_(nm)](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#sd_y_nm).  
+[Frame_Number](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#frame_number) and [False_positive](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#false_positive) are simply averaged and rounded.
 
 ### Update Results table with average localizations
 
