@@ -1,15 +1,18 @@
 ### General overview
 
 After [[installation|How to install plugin]] of plugin it will appear in the **Analyze** submenu of ImageJ (not Plugins):
-![position of plugin](http://katpyxa.info/software/DoM/DoM_location.png) 
+![position of plugin](http://katpyxa.info/software/DoM/DoM_location.v.1.1.1.png) 
 
 By clicking on it plugin's main menu with most common tasks will be shown: 
 
-![Main Menu](http://katpyxa.info/software/DoM/DoM_main_menu.png)
+![Main Menu](http://katpyxa.info/software/DoM/DoM_main_menu.v.1.1.1.png)
 
 Typical workflow is following: first open your image/movie with single molecules in ImageJ and start with [[Detect Molecules]] option. Plugin will detect and fit particles on image and compile results in [[Results table]] that will be shown in the end of the detection\analysis.
 
 To build superresolution image use [[Reconstruct Image]] menu. It will render all detected localizations using [[Results table]]. The last one is just regular ImageJ table and can be stored as tab-separated values, saved, loaded, modified, etc.
+
+There is a set of tools to analyze 3D [astigmatism](https://en.wikipedia.org/wiki/Cylindrical_lens) [LM](https://en.wikipedia.org/wiki/Super-resolution_microscopy#Localization_microscopy) data:
+[[Z axis (astigmatism)]].
 
 [[Drift Correction]] module will use cross-correlation function to correct for possible drift of microscope's stage during acquisition. It can be stored and loaded later using [[Load and Apply Drift Correction]] menu.
 
