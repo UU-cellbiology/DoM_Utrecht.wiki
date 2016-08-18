@@ -1,3 +1,23 @@
+## 1.1.1
+- added accounting for X and Y "wobbling" in Z calibration;
+- added "save", "load" and "show" options for Z calibration; 
+
+## 1.1.0
+- added colorcoded rendering of Z-stacks (max proj and average color);
+- it is accompanied by colorbar showing colorcode;
+- added multiple LUTS loaded from FIJI/ImageJ; 
+- added "Scaled colorcode for depth" option that stretches LUTs according to Z particles distribution; 
+
+## 1.0.2
+- Z-calibration dialog is almost completely re-written;
+- parameters as polynomial degree, zero position and range added to dialog and can be changed;
+- the dialog now works interactively in "non-modal" mode.
+
+## 1.0.1
+first addition of 3D astigmatism data processing: 
+- added dialog for z-calibration creation and fitting;
+- added rendering of 3D data that only supports "Z-stack" option.
+
 ## 1.0.0
 first release! many internal and external changes:
 - sequence of columns is changed in Results table (reason for version increase), new columns added (errors for SDX,SDY,etc), chi_square is now Rsquared of fit;
