@@ -14,6 +14,8 @@ Separate functions:
 <br />
 <br />
 <br />
+Most interesting page (rated by number of images per page):  
+[[How to quickly estimate SD of PSF in ImageJ]]
 <br />
 <br />
 <br />
