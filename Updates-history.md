@@ -7,6 +7,7 @@
 - it is accompanied by colorbar showing colorcode;
 - added multiple LUTS loaded from FIJI/ImageJ; 
 - added "Scaled colorcode for depth" option that stretches LUTs according to Z particles distribution; 
+- fixed duplicate fields names to enable call of "Reconstruct Image" from macro;
 
 ## 1.0.2
 - Z-calibration dialog is almost completely re-written;
