@@ -79,3 +79,11 @@ In this case if there are two overlapping particles at the same pixel, H(hue) an
 ### Z-distance between slices
 in nm, defines (well) distance between slices of rendered Z-stack in case of _Render as Z-stack method_ (see above.
 
+### Calculate Z-values based on calibration
+Convenient shortcut, so there is no need to click for and call [[Calculate Z values]]. Updated [[Results table]] with calculated Z coordinates.
+
+### [[Scaled colorcode for depth]]
+for explanation requires separate page (click on title).
+
+### LUT for colorcoded render
+Color look-up table list loaded from [available LUTs](http://imagej.net/Color_Image_Processing#Pseudo-color) at your installation of ImageJ/FIJI.
