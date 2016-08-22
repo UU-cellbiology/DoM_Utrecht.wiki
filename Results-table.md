@@ -17,7 +17,7 @@ Y coordinate of particle in nanometers derived from fitting.
 ### Y_loc_error(nm)
 Localization error of Y coordinate of particle in nanometers derived from fitting. It is estimated using [covariance matrix](http://ipnpr.jpl.nasa.gov/progress_report/42-122/122E.pdf).
 ### Z_(nm)
-Z coordinate of particle in nanometers derived from astigmatism calibration (to be implemented).
+Z coordinate of particle in nanometers [derived](Calculate Z values) from astigmatism [calibration](Make Z calibration).
 ### Z_loc_error(nm)
 Prrecision of calculation of Z coordinate of particle in nanometers [derived](Calculate Z values) from astigmatism [calibration](Make Z calibration) (to be implemented).
 ### Amplitude_fit
