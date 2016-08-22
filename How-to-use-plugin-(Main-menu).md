@@ -12,7 +12,7 @@ Typical workflow is following: first open your image/movie with single molecules
 To build superresolution image use [[Reconstruct Image]] menu. It will render all detected localizations using [[Results table]]. The last one is just regular ImageJ table and can be stored as tab-separated values, saved, loaded, modified, etc.
 
 There is a set of tools to analyze 3D [astigmatism](https://en.wikipedia.org/wiki/Cylindrical_lens) [LM](https://en.wikipedia.org/wiki/Super-resolution_microscopy#Localization_microscopy) data:  
-[[Z axis (astigmatism)]] consisting of [[Make Z calibration]], [[Calculate Z values]],[[Save/Load or Show Z calibration]].
+[[Z axis (astigmatism)]] consisting of [[Make Z calibration]], [[Calculate Z values]], [[Save/Load or Show Z calibration]].
 
 [[Drift Correction]] module will use cross-correlation function to correct for possible drift of microscope's stage during acquisition. It can be stored and loaded later using [[Load and Apply Drift Correction]] menu.
 
