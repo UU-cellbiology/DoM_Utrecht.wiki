@@ -1,6 +1,6 @@
 This module renders (reconstructs) detected localizations from [[Results table]] as a probability map. As a result, it generates 32-bit image where each molecule is represented as a [2D Gaussian](https://en.wikipedia.org/wiki/Gaussian_function#Two-dimensional_Gaussian_function) with integrated intensity of 1. Settings window looks like this:
 
-![parameters window](http://katpyxa.info/software/DoM/DoM_Reconstruct_Image.png)
+![parameters window](http://katpyxa.info/software/DoM/DoM_Reconstruct_Image_v.1.1.1.png)
 
 It has following parameters/comments:
 
