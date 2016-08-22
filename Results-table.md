@@ -19,7 +19,7 @@ Localization error of Y coordinate of particle in nanometers derived from fittin
 ### Z_(nm)
 Z coordinate of particle in nanometers derived from astigmatism calibration (to be implemented).
 ### Z_loc_error(nm)
-Prrecision of calculation of Z coordinate of particle in nanometers derived from astigmatism calibration (to be implemented).
+Prrecision of calculation of Z coordinate of particle in nanometers [derived](Calculate Z values) from astigmatism [calibration](Make Z calibration) (to be implemented).
 ### Amplitude_fit
 Amplitude of [2D Gaussian](https://en.wikipedia.org/wiki/Gaussian_function#Two-dimensional_Gaussian_function) derived from fitting. In camera/image counts.
 ### Amp_error
