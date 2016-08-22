@@ -57,3 +57,25 @@ The weighted average procedure happens with mean values and errors of [Z_(nm)](h
 ### Update Results table with average localizations
 
 in case the previous parameter is checked, updates [[Results table]] with recalculated values (according to rules above). In addition, for the parameters [IntegratedInt](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#integratedint), [SNR](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#snr), [R2_fit](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#r2_fit) and [Iterations_fit](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#iterations_fit) just simple average is calculated. 
+
+### 3D-reconstructions
+
+if checked, renders image using particles [Z coordinates](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#z_nm) with options below.
+
+### Render as Z-stack
+
+Reconstructs image as a set of Z-slices with distance between them defined by parameter below. At the current moment (August 2016) it does not take into account error in Z localization, i.e. each particle is plotted only once in stack (i.e. it is not rendered as 3D Gaussian).
+
+### Render as Colorcoded
+
+In this case plugin renders image where Z coordinate is coded by color defined by [LUT, color look-up table](https://en.wikipedia.org/wiki/Colour_look-up_table). How exactly it is done? It picks LUT selected by parameter below and converts each color to [HSB space](https://en.wikipedia.org/wiki/HSL_and_HSV). In short, any color can be represented in RGB space by three numbers, i.e. "intensities" of red, green or blue components.  Alternatively, it can be represented by H=hue (kind of "wavelength), S="[saturation](https://en.wikipedia.org/wiki/Colorfulness)" and B=brightness (kind of "intensity"). Plugin renders Z coordinate information using hue and saturation, while rendered intensity (localization precision) is coded in brightness value. It is coded in two different ways, more precisely:
+
+### Render as Colorcoded (added colors)
+In this case if there are two overlapping particles at the same pixel, their intensity will be summed up in B(brightness) channels. Values of H(hue) and S(saturation) will be calculated as [weighted averages](https://en.wikipedia.org/wiki/Weighted_arithmetic_mean) with intensities as weights. This type of rendering represents bright "transparent" accumulating rendering, making structures with overlapping pixels brighter, in comparison to:
+
+### Render as Colorcoded (max proj)
+In this case if there are two overlapping particles at the same pixel, H(hue) and S(saturation) values are picked from the particle with highest intensity (so its values becomes final B(brightness)).
+
+### Z-distance between slices
+in nm, defines (well) distance between slices of rendered Z-stack in case of _Render as Z-stack method_ (see above.
+
