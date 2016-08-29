@@ -1,3 +1,7 @@
+## 1.1.2
+- added calculation of Z-axis localization error;
+- for Z-stack reconstruction points are rendered as 3D Gaussians (normalized);
+
 ## 1.1.1
 - added accounting for X and Y "wobbling" in Z calibration;
 - added "save", "load" and "show" options for Z calibration; 
