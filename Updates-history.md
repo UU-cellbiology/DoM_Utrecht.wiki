@@ -1,3 +1,9 @@
+## 1.1.3
+extensive testing by Christophe [@cleterrier](https://github.com/cleterrier) lead to:
+- fixing 1/2 pixel shift in reporting X and Y localizations;
+- error for translation/average photoactivation rendering sequence;
+- particle detection with SD ~ 1 pixel efficiency; 
+
 ## 1.1.2
 - added calculation of Z-axis localization error;
 - for Z-stack reconstruction points are rendered as 3D Gaussians (normalized);
