@@ -1,3 +1,7 @@
+## 1.1.4
+- added chromatic aberration (color) correction. Needs some testing, when done, gonna be major update;
+- zmin and zmax are taken from the Results table, not from stored calibration;
+
 ## 1.1.3
 extensive testing by Christophe [@cleterrier](https://github.com/cleterrier) lead to:
 - fixing 1/2 pixel shift in reporting X and Y localizations;
