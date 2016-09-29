@@ -1,3 +1,7 @@
+## 1.1.5
+- error for borders of scaled z colorscale fixed;
+- added output of reference points for color correction to results table option; 
+ 
 ## 1.1.4
 - added chromatic aberration (color) correction. Needs some testing, when done, gonna be major update;
 - zmin and zmax are taken from the Results table, not from stored calibration;
