@@ -2,7 +2,7 @@ To use this plugin you would need to install [ImageJ](http://rsbweb.nih.gov/ij/d
 
 To install plugin itself, download these files:
  
-1. the [latest version of DoM](https://github.com/ekatrukha/DoM_Utrecht/blob/master/rel/DoM_GPU-1.1.3-RELEASE.jar?raw=true) **and** 
+1. the [latest version of DoM](https://github.com/ekatrukha/DoM_Utrecht/blob/master/rel/DoM_GPU-1.1.4-RELEASE.jar?raw=true) **and** 
 2. [jaolho library](https://github.com/ekatrukha/DoM_Utrecht/blob/master/rel/jaolho.jar?raw=true) **and** 
 3. [jocl library](https://github.com/ekatrukha/DoM_Utrecht/blob/master/rel/jocl-0.1.9.jar?raw=true) 
 
