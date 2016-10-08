@@ -1,6 +1,7 @@
 ## 1.1.5
 - error for borders of scaled z colorscale fixed;
-- added output of reference points for color correction to results table option; 
+- added output of reference points for color correction to results table option;
+- drift correction is FFT based now, no limit on maximum displacement between windows;
  
 ## 1.1.4
 - added chromatic aberration (color) correction. Needs some testing, when done, gonna be major update;
