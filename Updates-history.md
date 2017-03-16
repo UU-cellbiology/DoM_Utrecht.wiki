@@ -2,6 +2,7 @@
 - error for borders of scaled z colorscale fixed;
 - added output of reference points for color correction to results table option;
 - drift correction is FFT based now, no limit on maximum displacement between windows;
+- error for Y_(px) calculation in 'table' mode for color correction is fixed;
  
 ## 1.1.4
 - added chromatic aberration (color) correction. Needs some testing, when done, gonna be major update;
