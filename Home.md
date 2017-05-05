@@ -16,6 +16,7 @@ Separate functions:
 <br />
 _Most interesting page!_  
 <sup>(rated purely by number of images per page)</sup>  
+
 [[How to quickly estimate SD of PSF in ImageJ]]
 <br />
 <br />
