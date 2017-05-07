@@ -8,7 +8,6 @@
 * **[[How to use plugin (Main menu)]]**
 
 <br />
-<br />
 
 Major features:
 * **[[Detect Molecules]]** 
@@ -16,6 +15,8 @@ Major features:
 * **[[Results table]]**
 * **[[Drift correction]]**
 * **[[Chromatic correction]]**
+
+<br />
 
 > _Most interesting page!_   
 > <sup>(rated purely by number of images per page)</sup>  
