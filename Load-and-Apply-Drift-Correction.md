@@ -1,6 +1,6 @@
 Requires [[Results table]] loaded to ImageJ.  
 
-During prior usage of [[Drift Correction]], plugin usually generates additional table with drift correction values looking like this:
+In the end of [[Drift Correction]] process, plugin generates additional table with drift correction values looking like this:
 
 ![drift correction table](http://katpyxa.info/software/DoM/DoM_Drift_correction_table_.png)
 
