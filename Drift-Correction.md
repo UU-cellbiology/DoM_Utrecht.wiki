@@ -2,6 +2,10 @@ This module corrects for microscope's stage drift for localization microscopy ac
 
 The idea is that if there is a STORM/PALM acquisition of 10 000 frames, for example, then split it into 10 portions of 1000 frames (called window size), reconstruct detections in each window to 10 corresponding images (called here intermediate reconstructions) and find drift between them using normalized [cross-correlation](https://en.wikipedia.org/wiki/Cross-correlation). After finding precise values of shift in _X_ and _Y_ for each window, they are assigned to the middle position of each window and all values for frames inbetween are calculated using [linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation). As an output, this method generates additional table with drift in _X_ and _Y_ for each frame. It can be saved for inspection and analysis or for delayed [[Load and Apply Drift Correction]].
 
+Here is how it looks like all together:
+
+![scheme](http://katpyxa.info/software/DoM/DoM_Drift_correction_scheme.png)
+
 **Be aware** that for the rendering of intermediate reconstructions, this method automatically picks some values from the last used parameters of [[Reconstruct Image]] menu, shown at the bottom of the parameters window:
 
 ![menu view](http://katpyxa.info/software/DoM/DoM_Drift_correction_.png)
