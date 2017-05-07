@@ -4,7 +4,7 @@ The idea is that if there is a STORM/PALM acquisition of 10 000 frames, for exam
 
 **Be aware** that for the rendering of intermediate reconstructions, this method automatically picks some values from the last used parameters of [[Reconstruct Image]] menu, shown at the bottom of the parameters window:
 
-![menu view](http://katpyxa.info/software/DoM/DoM_Drift__correction.png)
+![menu view](http://katpyxa.info/software/DoM/DoM_Drift_correction_.png)
 
 Method uses following parameters:
 
