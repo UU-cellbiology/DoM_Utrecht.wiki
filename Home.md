@@ -7,15 +7,15 @@
 * **[[How to install plugin]]**
 * **[[How to use plugin (Main menu)]]**
 
+<br />
+<br />
+
 Major features:
 * **[[Detect Molecules]]** 
 * **[[Reconstruct Image]]**
 * **[[Results table]]**
 * **[[Drift correction]]**
 * **[[Chromatic correction]]**
-<br />
-<br />
-<br />
 
 > _Most interesting page!_   
 > <sup>(rated purely by number of images per page)</sup>  
