@@ -15,7 +15,7 @@ To build superresolution image use [[Reconstruct Image]] menu. It will render al
 
 There is a set of tools to analyze 3D [astigmatism](https://en.wikipedia.org/wiki/Cylindrical_lens) [LM](https://en.wikipedia.org/wiki/Super-resolution_microscopy#Localization_microscopy) data: [[Z axis (astigmatism)]] consisting of [[Make Z calibration]], [[Calculate Z values]], [[Save/Load or Show Z calibration]].
 
-To register channels of different colors and account for [chromatic aberration](https://en.wikipedia.org/wiki/Chromatic_aberration) on subpixel level, use [[Chromatic correction]] submenu. First you would need to [[Make chromatic calibration]], before you can apply it for localized [[Table correction]] or raw [[Image or stack correction]].
+To register channels of different colors and account for [chromatic aberration](https://en.wikipedia.org/wiki/Chromatic_aberration) on subpixel level, use [[Chromatic correction]] submenu. First you would need to [[Make chromatic calibration]], before you can apply it for localized Results [Table correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#table-correction) or raw [Image or stack correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#image-or-stack-correction).
 
 [[Link Particles to Tracks]] function will use detection results to construct tracks from particles' localization at different frames. These results can be used to [[load/save your tracks|MTrackJ export import]] in [MTrackJ](http://www.imagescience.org/meijering/software/mtrackj/) plugin format for further editing.
 
