@@ -69,11 +69,11 @@ If you choose to **store** calibration, it will be preserved at the ImageJ regis
 
 Also you can **save** calibration as a text file for the future use. But before using it for image/table registration, you will need to [load it](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#load-chromatic-correction) to ImageJ registry first.
 
-To help you decide, if the generated transformation is good enough to be stored or saved, a set of additional output is generated at the background.
+To help you decide, if the generated transformation is good enough to be stored or saved, a set of additional output can be generated.
 
 ### Additional output
 
-Meanwhile, the plugin will generate some images/tables for verification and quantification of color registration (depending on what checkboxes you chose at [parameters dialog](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters)). To understand them, it is important to realize, that the registration happens it two steps:
+Fepending on what checkboxes you ticked at [parameters dialog](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters), the plugin will generate some images/tables for verification and quantification of color registration. To understand them, it is important to realize, that the performed registration is divided into two steps:
 * first, rigid translation is performed on images (or on max intensity projections in case of stacks);
 * second, smooth B-spline grid transform is applied.
 
