@@ -131,4 +131,7 @@ In addition, it reports results of iterative refinement of B-spline grid (it bec
 
 As a very last step, it is recommended [to register](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#image-or-stack-correction) the WARPED image (or maximum projection of the stack) and compare it with the REFERENCE, to make visual confirmation of calibration quality.
 
+***
+
+
 If you have any feedback, question or suggestion (on how to improve this description), write me an email to katpyxa (at) gmail.com
