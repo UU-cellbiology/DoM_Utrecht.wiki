@@ -49,6 +49,7 @@ What this dialog asks you to do is to make a REFERENCE image "active" or "curren
 In addition, if there is a ROI selected in the "active" image, the plugin will automatically crop the image to this ROI for analysis. So if you want to use the whole image, make sure there is no selected ROI. 
 
 This "ROI selection" feature is added for cases when you simultaneously project both channels on different areas of the same camera's chip using channel splitter (for example, [OptoSplit](https://www.cairn-research.co.uk/products/fluorescence-detection/image-splitters/)). As a result, just a single calibration stack/image file can be used as an input. It is convenient for _in vitro_ single molecule experiments (no need to split calibration data). Be aware, that in this case the origin of coordinates moves to the left top corner of the selected ROI (for each channel). Which means that for the later usage of Results Table/Image correction you would need to crop images to the same ROIs first, before detection.
+Also, if particles brightness/background differs considerably in both channels, it can affect detection and so it can be a good idea to split the image to two separate images/stacks and proceed without any ROI selection.
 
 Click OK and [[Detect Molecules]] dialog will appear. Adjust detection parameters (SD of PSF) for this specific channel (it is recommended to check "Mark detected particles" option for visual inspection) and click OK. The plugin will detect reference particles in REFERENCE channel.
 
