@@ -31,3 +31,18 @@ Adds round circles on top of detected particles to the [overlay](https://imagej.
 
 ### Ignore false positives
 With this option checked, all ["false positives"](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#false_positive) particles are ignored and not added to Results table.
+
+***
+
+### How does detection works?
+
+In short, detection/fitting scheme is presented on this picture:
+
+![detection scheme](http://katpyxa.info/software/ComDet/Detection.png)  
+
+First, the image is convoluted with Gaussian mexican hat filter with the size provided by user (PSF standard deviation, see above). Gaussian filter enhances spots of specified size, while the addition of "mexican hat" lobes removes inhomogeneous background.
+
+On the second stage plugin builds histogram of convoluted image and fits it with Gaussian to find a threshold. Gaussian fit estimates noise and average background value, i.e. majority of pixels at the image. From this the threshold value of 3*SD (from fitting) is calculated.
+
+Convoluted image is thresholded, some speckles are removed with dilution/erosion operations and so leftover spots are used to calculate centroid _x_,_y_ on original image. These values are used as initial parameters for 2D Gaussian fitting on original image.
+
