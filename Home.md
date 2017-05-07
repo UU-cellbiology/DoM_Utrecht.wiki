@@ -7,7 +7,7 @@
 * **[[How to install plugin]]**
 * **[[How to use plugin (Main menu)]]**
 
-Separate functions:
+Main features:
 * **[[Detect Molecules]]** 
 * **[[Reconstruct Image]]**
 * **[[Results table]]**
