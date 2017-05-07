@@ -29,8 +29,6 @@ Last two menus "Load" and "Save" particles in "old DoM format" intended for reve
 * **[[Reconstruct Image]]** 
 * **[[Results table]]** 
 * **[[Drift Correction]]** 
-* **[[Load and Apply Drift Correction]]** 
 * **[[Z axis (astigmatism)]]**
 * **[[Chromatic correction]]**
 * **[[Link Particles to Tracks]]** 
-* **[[MTrackJ export import]]** 
