@@ -93,8 +93,9 @@ If you see that some particle pairs are missing (that should be included), it is
 in the [parameters](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters) section.  
 
 Adjusting these parameters often can fix "wrong" linking of particle detections in different channels.   
-But be aware, that lowering of SNR threshold will deteriorate registration precision. Which means that for a better final accuracy one can consider a new acquisition of calibration images/experimental data.
+But be aware, that lowering of SNR threshold will deteriorate registration precision. Which means that for a better final accuracy one can consider a new acquisition of calibration images/experimental data.  
 
+Absence of detected pair at some areas or field of view will lead to poorer registration at these locations. 
 
 ### Show final distortion map
 
