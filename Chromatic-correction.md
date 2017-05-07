@@ -12,7 +12,7 @@ Typical workflow is following: first you need to **[[Make chromatic calibration]
 
 ![menu](http://katpyxa.info/software/DoM/DoM_CC_menu.png)
 
-The general idea is that there are two channels: REFERENCE and WARPED. Based on provided images, plugin will make a transform (taken from chromatic calibration), making WARPED channel image (or [[Results table]]) as close as possible to the REFERENCE channel (which remains unchanged). Which channel should be a reference, which should be warped one? Usually green (510 nm) channel is optimal for objectives, so it is used as a reference. For plugin itself there is really no difference, it will register any two provided channels.
+The general idea is that there are two channels: REFERENCE and WARPED. Based on provided images (spots detected there), plugin will make a transform (taken from chromatic calibration), making WARPED channel image (or [[Results table]]) as close as possible to the REFERENCE channel (which remains unchanged). Which channel should be a reference, which should be warped one? Usually green (510 nm) channel is optimal for objectives, so it is used as a reference. For plugin itself there is really no difference, it will register any two provided channels.
   
 ***
 
