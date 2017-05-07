@@ -24,7 +24,7 @@ To register channels of different colors and account for [chromatic aberration](
 Last two menus "Load" and "Save" particles in "old DoM format" intended for reverse compatibility with previous versions of plugin.
 
 ***
- Here is list of links to wiki pages with detailed description of each function:
+ Here is list of links to wiki pages with detailed description of main features:
 * **[[Detect Molecules]]** 
 * **[[Reconstruct Image]]** 
 * **[[Results table]]** 
