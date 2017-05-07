@@ -38,5 +38,5 @@ Plugin will save current stored in "ImageJ registry" calibration as a text file 
 Plugin will read provided text file with calibration and load it to "ImageJ registry", so it will become current active correction.
 
 ### Show stored chromatic correction
-Plugin will output to the [Log](https://imagej.nih.gov/ij/docs/guide/146-24.html) window details of the current chromatic calibration/transform stored in "ImageJ registry". It is useful if you want quickly check on it, since it gives calibration date, image size and translation in X and Y. Also there is a whole bunch of B-splines coefficients, they can be ignored.
+Plugin will output to the [Log](https://imagej.nih.gov/ij/docs/guide/146-24.html) window details of the current chromatic calibration/transform stored in "ImageJ registry". It is useful if you want quickly check on it, since it gives calibration date, image/pixel size and translation shifts in X and Y. In the end there is a whole bunch of B-splines coefficients, they can be safely ignored.
 
