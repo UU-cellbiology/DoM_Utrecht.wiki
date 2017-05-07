@@ -73,17 +73,17 @@ To help you decide, if the generated transformation is good enough to be stored 
 
 ### Additional output
 
-Fepending on what checkboxes you ticked at [parameters dialog](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters), the plugin will generate some images/tables for verification and quantification of color registration. To understand them, it is important to realize, that the performed registration is divided into two steps:
-* first, rigid translation is performed on images (or on max intensity projections in case of stacks);
-* second, smooth B-spline grid transform is applied.
+Depending on what checkboxes are ticked at the initial [parameters dialog](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters), the plugin will generate some images/tables for verification and quantification of color registration. To understand them, it is important to know that the performed registration happens in two steps:
+* first, optimal rigid translation is performed on images (or on max intensity projections in case of stacks) using cross-correlation;
+* second, smooth B-spline grid transformation is applied.
 
 ### Show points used for calibration
 
-If this option is selected (which is recommended), plugin will generate a composite image with overlay that marks points, used as a reference for registration (if stacks provided, maximum intensity images are shown):
+If this option is selected (which is recommended), the plugin will generate a composite image with overlay that marks final particles selection used as a reference for registration (if stacks provided, maximum intensity images are shown):
 
 ![points](http://katpyxa.info/software/DoM/DoM_CC_points_image.png)
 
-In this case REFERENCE channel will use green LUT and WARPED channel will use red LUT. Points in reference channel are marked with circles which are connected by lines with their corresponding image in warped image (marked by crosses). Only points higher then provided [SNR threshold](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters) are used and displayed. Plus, only those points, for which corresponding neighbor was found.  
+In this case REFERENCE channel will use green LUT and WARPED channel will use red LUT. Used particles in reference channel are marked with circles which are connected by lines with their corresponding image in warped image (marked by crosses). Only points higher then provided [SNR threshold](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters) are used and displayed. Plus, only those points, for which corresponding neighbor was found.  
 
 If you see that some points are missing (that should be included), run calibration procedure again and try to:
 1. lower SNR threshold
