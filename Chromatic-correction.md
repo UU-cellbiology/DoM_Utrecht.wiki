@@ -1,0 +1,42 @@
+This submenu provides tools for subpixel correction of [chromatic aberration](https://en.wikipedia.org/wiki/Chromatic_aberration), i.e. the phenomenon, when lights of different colors take different routes through microscope's optical path, for example:
+
+![explanation](http://katpyxa.info/software/DoM/DoM_CC_explanation.png)
+
+The majority of modern microscope objectives are designed to correct for this effect. Usually it is rarely noticeable during regular imaging, but when it comes to the superresolution, subpixel discrepancies of 20 or 30 nm are becoming important.
+
+In general, distortion of image in one channel with respect to another is not limited to regular affine transforms (translation, scaling, rotation), so the plugin uses continuous smooth [B-spline](https://en.wikipedia.org/wiki/B-spline) grid registration based on Matlab code/paper described [here](https://nl.mathworks.com/matlabcentral/fileexchange/20057-b-spline-grid--image-and-point-based-registration?focused=5182968&tab=function). As a calibration reference it uses image (or stack) of subdiffraction spots, visible in both channels. The final registration accuracy is in the order of 2-3 nm or less (SD of difference), but it depends on specific optical path, density of calibration spots, etc. You can estimate it yourself using two independent images. Here is example of registration map shifts without translational component for above picture:
+
+![illustration](http://katpyxa.info/software/DoM/DoM_CC_map_ill.png)
+
+Typical workflow is following: first you need to **[[Make chromatic calibration]]** (click link for instructions), which later can be used for Results [Table correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#table-correction) or raw [Image or stack correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#image-or-stack-correction). Calibration can be stored (to ImageJ registry/preferences) or saved on a hard drive.
+
+![menu](http://katpyxa.info/software/DoM/DoM_CC_menu.png)
+
+The general idea is that there are two channels: REFERENCE and WARPED. Based on provided images, plugin will make a transform (taken from chromatic calibration), making WARPED channel image (or [[Results table]]) as close as possible to the REFERENCE channel (which remains unchanged). Which channel should be a reference, which should be warped one? Usually green (510 nm) channel is optimal for objectives, so it is used as a reference. For plugin itself there is really no difference, it will register any two provided channels.
+  
+***
+
+
+**NB:** After performing calibration, the transform/calibration can be **stored** in "ImageJ registry" and so further it will be used to correct for chromatic aberration. Keep in mind, that after you restart ImageJ/FIJI, the transform/calibration will still be there. For example, when you run [Table correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#table-correction), plugin will not ask you for the calibration file/transform. The current **stored** version of transform is used for registration. But you can [look at it](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#show-stored-chromatic-correction), [save it](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#save-current-chromatic-correction) to a disk or [load](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#load-chromatic-correction) "to registry" another transform/calibration.
+
+***
+### [[Make chromatic calibration]]
+
+Please click on the title.
+ 
+### Table correction
+This function will apply **stored** transform/calibration to detection [[Results table]], assuming provided data comes from WARPED channel. Table will be updated, i.e. original results will be overwritten. This option should be used for superresolution localization data.
+
+### Image or stack correction
+This function will apply **stored** transform/calibration to the currently selected image or stack, assuming provided data comes from WARPED channel. It will generate new image/stack, leaving original unchanged. It uses linear interpolation of the picture, so it should not be applied to single molecule data, it is done mostly for illustration/verification purposes. You will get more precise results if you first fit single molecule data and than apply [Table correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#table-correction), rather than apply stack correction and than fitting.
+But still it is a very convenient option to show movies/pictures with included correction.
+
+### Save current chromatic correction
+Plugin will save current stored in "ImageJ registry" calibration as a text file that can be loaded later.
+
+### Load chromatic correction
+Plugin will read provided text file with calibration and load it to "ImageJ registry", so it will become current active correction.
+
+### Show stored chromatic correction
+Plugin will output to the [Log](https://imagej.nih.gov/ij/docs/guide/146-24.html) window details of the current chromatic calibration/transform stored in "ImageJ registry". It is useful if you want quickly check on it, since it gives calibration date, image size and translation in X and Y. Also there is a whole bunch of B-splines coefficients, they can be ignored.
+
