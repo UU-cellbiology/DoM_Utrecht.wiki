@@ -79,5 +79,46 @@ Plugin generates some images/tables for verification and quantification of color
 
 ### Show points used for calibration
 
-If this option is selected, plugin will generate a composite image with overlay that marks points, used as a reference for registration:
-[!points](http://katpyxa.info/software/DoM/DoM_CC_points_image.png)
+If this option is selected (which is recommended), plugin will generate a composite image with overlay that marks points, used as a reference for registration (if stacks provided, maximum intensity images are shown):
+
+![points](http://katpyxa.info/software/DoM/DoM_CC_points_image.png)
+
+In this case REFERENCE channel will use green LUT and WARPED channel will use red LUT. Points in reference channel are marked with circles which are connected by lines with their corresponding image in warped image (marked by crosses). Only points higher then provided [SNR threshold](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters) are used and displayed. Plus, only those points, for which corresponding neighbor was found.  
+
+If you see that some points are missing (that should be included), run calibration procedure again and try to:
+1. lower SNR threshold
+2. Increase maximum distance for search
+in the [parameters](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters) section.
+
+### Show final distortion map
+
+If this option is checked, the illustration of vector map of displacements should appear:
+
+![vectormap](http://katpyxa.info/software/DoM/DoM_CC_vector_map.png)
+
+It is generated purely for illustration. First of all, this is map of displacements **after** whole image rigid translation registration, which account for overall image shift in _X_ and _Y_. The length of arrows (vectors) is relative, i.e. it is not equal to real displacements (arrows are longer). To get absolute values, one needs to refer/check option to display the following table:
+
+### Provide reference points coordinates in Results
+
+If this option is checked, following Results table is generated:
+![results_table](http://katpyxa.info/software/DoM/DoM_CC_results_table.png)
+
+Here is description of columns (everything is in nm):
+* (1-2) _X_ and _Y_ coordinates of points in REFERENCE channel
+* (3-4) _X_ and _Y_ coordinates of corresponding points in WARPED channel (before registration)
+* (5-6) _X_ and _Y_ coordinates of corresponding points in WARPED channel after rigid translation
+* (7-8) _X_ and _Y_ coordinates of corresponding points in WARPED channel after rigid translation and B-spline grid transform
+* (9) distance between points (1-2) and (3-4)
+* (10) distance between points (1-2) and (5-6)
+* (10) distance between points (1-2) and (7-8)
+
+in addition, the plugin outputs some results to Log window:
+
+### Log window results
+
+![log_window](http://katpyxa.info/software/DoM/DoM_CC_Log_Window.png)
+
+As can be seen from this example, the plugin reports results of rigid translation registration (in pixels), number of particles used for calibration and their density. The higher the density, the better the registration.
+In addition, it reports results of iterative refinement of B-spline grid (it becomes x2 denser/more detailed at each step).
+
+If you have any feedback, question or suggestion (on how to improve this description), write me an email to katpyxa (at) gmail.com
