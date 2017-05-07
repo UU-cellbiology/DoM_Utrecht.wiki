@@ -25,7 +25,7 @@ Renders final drift corrected image using last set of parameters from [[Reconstr
 Does that by adding new image stack with intermediate reconstructions.
 
 ### Show cross-correlation maps
-Shows stack of normalized cross-correlations in _X_ and _Y_ between intermediate reconstructions.The final drift values before linear interpolation are picked as values corresponding to pixel with maximum intensity on each map.
+Shows stack of normalized cross-correlations in _X_ and _Y_ between intermediate reconstructions.The final drift values before linear interpolation are picked as values corresponding to pixel with maximum intensity on each map. Keep in mind that zero shift in _X_ and _Y_ corresponds to the middle pixel of the image. Read more about correlation [here](http://katpyxa.info/feedbacks/?p=379).
 
 ***
 ## Tips on usage
@@ -34,4 +34,4 @@ To find optimal parameters, check the option [Show intermediate reconstructions]
 
 Can be applied iteratively with gradually reducing [pixel size of reconstructions](#pixel-size-for-intermediate-reconstruction) and checked box for [Apply correction to Results table](#apply-correction-to-results-table).
 
-Fast and crude estimations can be done using big values of pixel size and localizations rendered with [fixed SD] (https://github.com/ekatrukha/DoM_Utrecht/wiki/Reconstruct-Image#sd-of-spots).
+Fast and crude estimations can be done using big values of pixel size and localizations rendered with [fixed SD](https://github.com/ekatrukha/DoM_Utrecht/wiki/Reconstruct-Image#sd-of-spots).
