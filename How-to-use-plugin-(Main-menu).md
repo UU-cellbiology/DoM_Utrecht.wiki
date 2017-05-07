@@ -7,9 +7,9 @@ By clicking on it plugin's main menu with most common tasks will be shown:
 
 ![Main Menu](http://katpyxa.info/software/DoM/DoM_main_menu.v.1.1.5.png)
 
-Typical workflow is following: first open your image/movie with single molecules in ImageJ and start with **[[Detect Molecules]]** option. Plugin will detect and fit particles on image and compile results in [[Results table]] that will be shown in the end of the detection\analysis.
+Typical workflow is following: first open your image/movie with single molecules in ImageJ and start with **[[Detect Molecules]]** option. Plugin will detect and fit particles on image and compile results in **[[Results table]]** that will be shown in the end of the detection\analysis.
 
-To build superresolution image use **[[Reconstruct Image]]** menu. It will render all detected localizations using **[[Results table]]**. The last one is just regular ImageJ table and can be stored as tab-separated values, saved, loaded, modified, etc.
+To build superresolution image use **[[Reconstruct Image]]** menu. It will render all detected localizations using [[Results table]]. The last one is just regular ImageJ table and can be stored as tab-separated values, saved, loaded, modified, etc.
 
 **[[Drift Correction]]** module will use cross-correlation function to correct for possible drift of microscope's stage during acquisition. It can be stored and loaded later using [[Load and Apply Drift Correction]] menu.
 
