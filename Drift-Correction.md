@@ -1,10 +1,10 @@
 This module corrects for microscope's stage drift for localization microscopy acquisitions using normalized [cross-correlation](https://en.wikipedia.org/wiki/Cross-correlation) of partially reconstructed images. Requires loaded [[Results table]].
 
-The idea is that if there is a STORM/PALM acquisition of 10 000 frames, for example, then split it into 10 portions of 1000 frames (called window size), reconstruct detections in each window to 10 corresponding images (called here intermediate reconstructions) and find drift between them using [cross-correlation](https://en.wikipedia.org/wiki/Cross-correlation). After finding precise values of shift in _X_ and _Y_ for each window, they are assigned to the middle position of each window and all values for frames inbetween are calculated using [linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation). As an output, this method generates additional table with drift in _X_ and _Y_ for each frame. It can be saved for inspection and analysis or for delayed [[Load and Apply Drift Correction]].
+The idea is that if there is a STORM/PALM acquisition of 10 000 frames, for example, then split it into 10 portions of 1000 frames (called window size), reconstruct detections in each window to 10 corresponding images (called here intermediate reconstructions) and find drift between them using normalized [cross-correlation](https://en.wikipedia.org/wiki/Cross-correlation). After finding precise values of shift in _X_ and _Y_ for each window, they are assigned to the middle position of each window and all values for frames inbetween are calculated using [linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation). As an output, this method generates additional table with drift in _X_ and _Y_ for each frame. It can be saved for inspection and analysis or for delayed [[Load and Apply Drift Correction]].
 
 **Be aware** that for the rendering of intermediate reconstructions, this method automatically picks some values from the last used parameters of [[Reconstruct Image]] menu, shown at the bottom of the parameters window:
 
-![menu view](http://katpyxa.info/software/DoM/DoM_Drift_correction.png)
+![menu view](http://katpyxa.info/software/DoM/DoM_Drift__correction.png)
 
 Method uses following parameters:
 
@@ -14,9 +14,6 @@ is in nm. Average localization precision in _X_ and _Y_ provided above should ge
 ### Window size
 Number of frames used to build one intermediate reconstruction. Total number of frames is split into portions of this size. If anything left, let's say there are 10200 images and window size is 1000, there would be 10 images of 1000 frames and last 200 would use drift values from the last frame. 
 To estimate its minimal possible value, pick a number of frames that would give at least crude recognizable picture of structure that is imaged.
-
-### Maximum shift between windows
-is in nm. Defines upper border of how far stage possibly moved between consecutive windows. It must be bigger then previous parameter. The speed of the method depends mostly on this value, together with pixel size. It can be estimated as a characteristic size of "smear" of structure of interest when whole dataset is reconstructed without drift correction, divided by expected number of intermediate reconstructions. 
 
 ### Apply correction to Results table
 when checked, modifies X and Y coordinates of [[Results table]] (both in px and nm) with drift corrected values. Otherwise leaves table unchanged.
