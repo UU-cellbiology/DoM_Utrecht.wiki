@@ -9,8 +9,8 @@ For this purpose we usually use **photomask** (glass covered with non-transparen
 ![photomask_green](http://katpyxa.info/software/DoM/DoM_CC_photomask_green.png)
 ![photomask_red](http://katpyxa.info/software/DoM/DoM_CC_photomask_red.png)
 
-Alternatively, one can use **multi-color [Tetraspeck beads](https://www.thermofisher.com/order/catalog/product/T7279)** or two-color single molecules or even some non-specific small bright dirt spots on the coverslip, as soon as it is visible in both channels. The input data should not necessarily be only one image per channel, it can be a stack (but frames between channels should correspond to the same field of view).  
-If there is only one bead/subdiffraction spot in the field of view, calibration data can be made by scanning stage in _X_ and _Y_ and making picture in both channels. The important thing is to cover a whole filed of view, so chromatic aberration can be properly mapped. Here is example of stack with beads using stage scan:
+Alternatively, one can use **multi-color [Tetraspeck beads](https://www.thermofisher.com/order/catalog/product/T7279)** or two-color single molecules or even some non-specific small bright dirt spots on the coverslip, as soon as they are visible in both channels. The input data should not necessarily be only one image per channel, it can be a stack (but frames between channels should correspond to the same field of view).  
+If there is only one bead/subdiffraction spot in the field of view, the calibration data can be made by scanning stage in _X_ and _Y_ and making picture in both channels. The important thing is to cover a whole filed of view, so chromatic aberration can be properly mapped across whole area. Here is example of stack with beads using stage scan:
 
 ![beads_scan](http://katpyxa.info/software/DoM/DoM_CC_beads__scan.gif)
 
@@ -28,12 +28,12 @@ Following dialog should be displayed:
 
 ![General parameters](http://katpyxa.info/software/DoM/DoM_CC_cal_gen_parameters.png)
 
-First parameter "_Max distance between particle images in both channels_" defines, well, maximum distance (in pixels) between particle image in both channel. For each detected particle in REFERENCE channel the plugin will search for the closest detected particle in WARPED within a circle of this radius.
+First parameter "_Max distance between particle images in both channels_" defines, well, maximum distance (in pixels) between particle images (centers) in both channel. For each detected particle in REFERENCE channel the plugin will search for the closest detected particle in WARPED within a circle of this radius.
 
-The value of "_SNR threshold filter_" allows to filter out dim particles (dirt, false detections, etc) used for calibration by providing threshold for particles' [SNR](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#snr). The brighter the particle, the better localization precision and calibration. 
-You can estimate its value by first [detecting particles](https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules) on your images and checking [[Results table]], which one to keep, which one to ignore.
+The value of "_SNR threshold filter_" allows to filter out dim particles (dirt, false detections, etc) used for calibration by providing threshold for particles' [SNR](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#snr). The brighter the particle, the better localization precision and the calibration. 
+You can estimate threshold SNR value by first [detecting particles](https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules) on your images and checking [[Results table]], which ones to keep, which ones to ignore.
 
-Remaining checkboxes regulate generation of additional information/images (described below) used for the calibration verification and it is strongly recommended to keep them on.
+Remaining checkboxes define generation of additional information/images (described below) used for the calibration verification. It is strongly recommended to check them, explore the outcome and re-do calibration with adjusted parameters' values.
 
 Click OK to proceed.
 
@@ -42,13 +42,13 @@ The following window should appear:
 
 ![ref_channel](http://katpyxa.info/software/DoM/DoM_CC_ref_dialog.png)
 
-First of all, this window is "non-blocking", i.e. allows you to operate ImageJ and just hangs there, waiting its buttons to be clicked. So if you didn't load your calibration images yet, you can still do it now. 
+First of all, this window is "non-blocking", i.e. allows you to operate ImageJ and while it just hangs in the background, waiting for its buttons to be clicked. So if you didn't load your calibration images yet, you can still do it easily now. 
 
-What it asks you to do is to make REFERENCE image "active" or "currently chosen". You can do it by clicking on the window containing corresponding image/stack.
+What this dialog asks you to do is to make a REFERENCE image "active" or "currently chosen". You can do it by just clicking on the ImageJ window containing corresponding image/stack.
 
-In addition, if there is ROI selected in the "active" image, for analysis, the plugin will automatically crop image to this ROI. If you want to use the whole image, make sure there is no selected ROI. 
+In addition, if there is a ROI selected in the "active" image, the plugin will automatically crop the image to this ROI for analysis. So if you want to use the whole image, make sure there is no selected ROI. 
 
-This feature is added in case you simultaneously project both channels on the camera's chip using channel splitter (for example, [OptoSplit](https://www.cairn-research.co.uk/products/fluorescence-detection/image-splitters/)). Be aware, that in this case the origin of coordinates moves to left top corner of ROI. Which means that for Results Table/Image correction you would need to crop images to the same ROI first, before detection.
+This feature is added in case you simultaneously project both channels on the camera's chip using channel splitter (for example, [OptoSplit](https://www.cairn-research.co.uk/products/fluorescence-detection/image-splitters/)) and have just one calibration stack/image as input. It is convenient for in vitro single molecule experiments (no need to split calibration date). Be aware, that in this case the origin of coordinates moves to the left top corner of the selected ROI. Which means that for the later usage of Results Table/Image correction you would need to crop images to the same ROI first, before detection.
 
 Click OK and [[Detect Molecules]] dialog will appear. Adjust detection parameters (SD of PSF) for this specific channel (it is recommended to check "Mark detected particles" option) and click OK. Plugin will detect reference particles in REFERENCE channel.
 
