@@ -20,10 +20,10 @@ The general idea is that there are two channels: REFERENCE and WARPED. Based on 
 **NB:** After performing calibration, the transform/calibration can be **stored** in "ImageJ registry" and so further it will be used to correct for chromatic aberration. Keep in mind, that after you restart ImageJ/FIJI, the transform/calibration will still be there. For example, when you run [Table correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#table-correction), plugin will not ask you for the calibration file/transform. The current **stored** version of transform is used for registration. But you can [look at it](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#show-stored-chromatic-correction), [save it](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#save-current-chromatic-correction) to a disk or [load](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#load-chromatic-correction) "to registry" another transform/calibration.
 
 ***
-### [[Make chromatic calibration]]
 
-Please click on the title.
- 
+
+### [[Make chromatic calibration]] <sup>(click to read)</sup>
+
 ### Table correction
 This function will apply **stored** transform/calibration to detection [[Results table]], assuming provided data comes from WARPED channel. Table will be updated, i.e. original results will be overwritten. This option should be used for superresolution localization data.
 
