@@ -76,6 +76,7 @@ To help you decide, if the generated transformation is good enough to be stored 
 Depending on what checkboxes are ticked at the initial [parameters dialog](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters), the plugin will generate some images/tables for verification and quantification of color registration. To understand them, it is important to know that the performed registration happens in two steps:
 * first, optimal rigid translation is performed on images (or on max intensity projections in case of stacks) using cross-correlation;
 * second, smooth B-spline grid transformation is applied.
+Here is description of the generated data to help you decide on the quality of calibration.
 
 ### Show points used for calibration
 
@@ -89,6 +90,7 @@ If you see that some points are missing (that should be included), run calibrati
 1. lower SNR threshold
 2. Increase maximum distance for search
 in the [parameters](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters) section.
+Adjusting these parameters can help fixing "wrong" linking of particle detection in different channels. 
 
 ### Show final distortion map
 
