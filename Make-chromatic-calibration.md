@@ -27,3 +27,11 @@ _Analyse -> DoM vX.X.X -> Chromatic correction -> **Make chromatic calibration**
 Following dialog should be displayed:  
 
 ![General parameters](http://katpyxa.info/software/DoM/DoM_CC_cal_gen_parameters.png)
+
+First parameter "_Max distance between particle images in both channels_" defines, well, maximum distance (in pixels) between particle image in both channel. For each detected particle in REFERENCE channel the plugin will search for the closest detected particle in WARPED within a circle of this radius.
+
+The value of "_SNR threshold filter_" allows to filter out dim particles (dirt, false detections, etc) used for calibration by providing threshold for particles' [SNR](https://github.com/ekatrukha/DoM_Utrecht/wiki/Results-table#snr).  
+You can estimate its value by first [detecting particles](https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules) on your images and checking [[Results table]], which one to keep, which one to ignore.
+
+Remaining checkboxes regulate generation of additional information/images (described below) used for the calibration verification and it is strongly recommended to keep them on.
+
