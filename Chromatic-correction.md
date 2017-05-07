@@ -8,7 +8,7 @@ In general, distortion of image in one channel with respect to another is not li
 
 ![illustration](http://katpyxa.info/software/DoM/DoM_CC_map_ill.png)
 
-Typical workflow is following: first you need to **[[Make chromatic calibration]]** (click link for instructions), which later can be used for Results [Table correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#table-correction) or raw [Image or stack correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#image-or-stack-correction). Calibration can be stored (to ImageJ registry/preferences) or saved on a hard drive.
+Typical workflow is following: first you need to **[[Make chromatic calibration]]** (click link for instructions), which can be later used for Results [Table correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#table-correction) or raw [Image or stack correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#image-or-stack-correction). Calibration can be stored (to ImageJ registry/preferences) or saved on a hard drive.
 
 ![menu](http://katpyxa.info/software/DoM/DoM_CC_menu.png)
 
