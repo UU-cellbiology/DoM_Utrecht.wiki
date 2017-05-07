@@ -23,7 +23,7 @@ The general idea is that there are two channels: REFERENCE and WARPED. Based on 
 
 
 ### [[Make chromatic calibration]] 
-It is the most important/crucial step, so it has its own page with detailed description (click on header and read carefully)  
+It is the most important/crucial step, so it has its own page with detailed description (click on the header and read carefully)  
 
 ### Table correction
 This function will apply **stored** transform/calibration to detection [[Results table]], assuming provided data comes from WARPED channel. Table will be updated, i.e. original results will be overwritten. This option should be used for superresolution localization data.
