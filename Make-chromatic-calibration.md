@@ -124,7 +124,11 @@ in addition, the plugin outputs some results to Log window:
 
 ![log_window](http://katpyxa.info/software/DoM/DoM_CC_Log_Window.png)
 
-As can be seen from this example, the plugin reports results of rigid translation registration (in pixels), number of particles used for calibration and their density. The higher the density, the better the registration.
+As can be seen from this example, the plugin reports results of rigid translation registration (in pixels), number of particles used for calibration and their density. The higher the density, the more precise is the registration.
 In addition, it reports results of iterative refinement of B-spline grid (it becomes x2 denser/more detailed at each step).
+
+### Verification
+
+As a very last step, it is recommended [to register](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#image-or-stack-correction) the WARPED image (or maximum projection of the stack) and compare it with the REFERENCE, to make visual confirmation of calibration quality.
 
 If you have any feedback, question or suggestion (on how to improve this description), write me an email to katpyxa (at) gmail.com
