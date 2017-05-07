@@ -90,9 +90,10 @@ In this image the REFERENCE channel will use green LUT and the WARPED channel wi
 If you see that some particle pairs are missing (that should be included), it is a good idea to run the whole calibration procedure again and try to:
 1. Lower SNR threshold
 2. Increase maximum distance for search
-in the [parameters](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters) section.
-Adjusting these parameters can help fixing "wrong" linking of particle detection in different channels.   
-But be aware, that low SNR deteriorates registration, which means that sometimes calibration images needs to be re-made.
+in the [parameters](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters) section.  
+
+Adjusting these parameters often can fix "wrong" linking of particle detections in different channels.   
+But be aware, that lowering of SNR threshold will deteriorate registration precision. Which means that for a better final accuracy one can consider a new acquisition of calibration images/experimental data.
 
 
 ### Show final distortion map
