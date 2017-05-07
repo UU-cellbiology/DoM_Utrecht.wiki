@@ -50,22 +50,20 @@ In addition, if there is a ROI selected in the "active" image, the plugin will a
 
 This "ROI selection" feature is added for cases when you simultaneously project both channels on different areas of the same camera's chip using channel splitter (for example, [OptoSplit](https://www.cairn-research.co.uk/products/fluorescence-detection/image-splitters/)). As a result, just a single calibration stack/image file can be used as an input. It is convenient for _in vitro_ single molecule experiments (no need to split calibration data). Be aware, that in this case the origin of coordinates moves to the left top corner of the selected ROI (for each channel). Which means that for the later usage of Results Table/Image correction you would need to crop images to the same ROIs first, before detection.
 
-Click OK and [[Detect Molecules]] dialog will appear. Adjust detection parameters (SD of PSF) for this specific channel (it is recommended to check "Mark detected particles" option) and click OK. Plugin will detect reference particles in REFERENCE channel.
+Click OK and [[Detect Molecules]] dialog will appear. Adjust detection parameters (SD of PSF) for this specific channel (it is recommended to check "Mark detected particles" option for visual inspection) and click OK. The plugin will detect reference particles in REFERENCE channel.
 
 ### Choose WARPED channel
 
-Again, following non-blocking dialog will appear, asking you now to make active window with WARPED image/stack:
+Another non-blocking dialog will appear, asking you now to make active window with WARPED image/stack:
 
 ![dialog_warped](http://katpyxa.info/software/DoM/DoM_CC_warp_dialog.png)
 
 As in previous step, detection parameter window will appear and plugin will detect corresponding particles in WARPED channel.
 
 ### Final dialog
-In the end, plugin will generate a set of verification images/data and the last final dialog should appear:
+In the end, the plugin will generate a set of verification images/data and the last final dialog should appear:
 
 ![final_dialog](http://katpyxa.info/software/DoM/DoM_CC_final_dialog.png)
-
-Output of calibration images will be described below (it depends on what checkboxes you chose at [parameters dialog](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters)), but here is what's need to be decided.
 
 If you choose to **store** calibration, it will be preserved at the ImageJ registry and will become current active calibration. So whenever you will need to correct image/table, plugin will not ask you for the calibration, it will just use the one that is currently **stored** (and it can be only one that is stored). If you restart ImageJ/FIJI (as well as computer), this calibration will still be there.
 
@@ -73,7 +71,7 @@ Also you can **save** calibration as a text file for the future use. But before 
 
 ### Additional output
 
-Plugin generates some images/tables for verification and quantification of color registration. To understand them, it is important to realize, that the registration happens it two steps:
+Meanwhile, the plugin will generate some images/tables for verification and quantification of color registration (depending on what checkboxes you chose at [parameters dialog](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-chromatic-calibration/_edit#chromatic-calibration-parameters)). To understand them, it is important to realize, that the registration happens it two steps:
 * first, rigid translation is performed on images (or on max intensity projections in case of stacks);
 * second, smooth B-spline grid transform is applied.
 
