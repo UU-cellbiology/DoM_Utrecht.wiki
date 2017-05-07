@@ -102,7 +102,7 @@ If this option is checked, the illustration of vector map of displacements shoul
 
 ![vectormap](http://katpyxa.info/software/DoM/DoM_CC_vector_map.png)
 
-It is generated purely for illustration. First of all, this is map of displacements **after** whole image rigid translation registration, which account for overall image shift in _X_ and _Y_. The length of arrows (vectors) is relative, i.e. it is not equal to real displacements (arrows are longer). To get absolute values, one needs to refer/check option to display the following table:
+It is generated purely for illustration. First of all, this is map of displacements **after** whole image rigid translation registration, which account for overall image shift in _X_ and _Y_. The length of arrows (vectors) is relative, i.e. it is not equal to real displacements (arrows are longer). Second, to get absolute values, one needs to refer/check option to display the following table:
 
 ### Provide reference points coordinates in Results
 
