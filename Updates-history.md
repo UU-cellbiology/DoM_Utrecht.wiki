@@ -1,3 +1,6 @@
+## 1.1.6 (coming soon)
+- in chromatic correction "warped" channel is MAX projection now, not default;
+
 ## 1.1.5
 - error for borders of scaled z colorscale fixed;
 - added output of reference points for color correction to results table option;
