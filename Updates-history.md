@@ -1,5 +1,6 @@
 ## 1.1.6 (coming soon)
 - in chromatic correction "warped" channel is MAX projection now, not default;
+- error in SNR estimation is fixed;
 
 ## 1.1.5
 - error for borders of scaled z colorscale fixed;
