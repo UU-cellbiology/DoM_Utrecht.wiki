@@ -3,6 +3,7 @@
 - error in SNR estimation is fixed;
 - "Sort Results" function updated to work with regular ResultsTable (which sometimes has 'hidden' columns);
 - Results table precision is now 2 (after floating point), so it should occupy much less space;
+- "Load Drift Correction" now automatically checks for the file separator (tab or comma);
 
 ## 1.1.5
 - error for borders of scaled z colorscale fixed;
