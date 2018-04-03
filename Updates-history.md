@@ -4,6 +4,8 @@
 - "Sort Results" function updated to work with regular ResultsTable (which sometimes has 'hidden' columns);
 - Results table precision is now 2 (after floating point), so it should occupy much less space;
 - "Load Drift Correction" now automatically checks for the file separator (tab or comma);
+- average localization precision is now estimated from detections where localization accuracy is less than 1 pixel (before it was only from true positives and caused crash, especially for 3D data), thanks to Christophe [@cleterrier](https://github.com/cleterrier);
+- final number of fitted localizations is now reported to Log file;
 
 ## 1.1.5
 - error for borders of scaled z colorscale fixed;
