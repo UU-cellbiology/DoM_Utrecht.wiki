@@ -3,11 +3,14 @@
 - error in SNR estimation is fixed; 
 - "Sort Results" function updated to work with regular ResultsTable (which sometimes has 'hidden' columns);
 - Results table precision is now 2 (after floating point), so it should occupy much less space;
+- "Load large Results Table" menu item allows to load, well, large Results Table;
 - "Load Drift Correction" now automatically checks for the file separator (tab or comma);
-- average localization precision is now estimated from detections where localization accuracy is less than 1 pixel (before it was only from true positives and caused crash, especially for 3D data), thanks to Christophe [@cleterrier](https://github.com/cleterrier);
+Thanks to Christophe [@cleterrier](https://github.com/cleterrier) following updates were made:
+- average localization precision is now estimated from detections where localization accuracy is less than 1 pixel (before it was only from true positives and caused crash, especially for 3D data), 
 - a final number of fitted localizations is now reported to Log file;
 - Z coordinate and localization error averaging is added to the 1 px averaging of photoactivation events;
 - for drift correction, added an option to calculate drift with first batch of frames as a reference (not consecutive). It should work better with smaller drift;
+- added export to ThunderSTORM format;
 
 ## 1.1.5
 - error for borders of scaled z colorscale fixed;
