@@ -4,7 +4,10 @@
 - "Sort Results" function updated to work with regular ResultsTable (which sometimes has 'hidden' columns);
 - Results table precision is now 2 (after floating point), so it should occupy much less space;
 - "Load large Results Table" menu item allows to load, well, large Results Table;
-- "Load Drift Correction" now automatically checks for the file separator (tab or comma);
+- "Load Drift Correction" now automatically checks for the file separator (tab or comma); 
+- Export/import to MTrackJ is fixed;
+- Main menu is rearranged to have two export/import groups;   
+
 Thanks to Christophe [@cleterrier](https://github.com/cleterrier) following updates were made:
 - average localization precision is now estimated from detections where localization accuracy is less than 1 pixel (before it was only from true positives and caused crash, especially for 3D data), 
 - a final number of fitted localizations is now reported to Log file;
