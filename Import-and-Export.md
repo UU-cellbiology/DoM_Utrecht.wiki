@@ -1,5 +1,15 @@
-So far uses [old MTrackJ format](http://www.imagescience.org/meijering/software/mtrackj/format/) before MTrackJ's version 1.5.0. Needs update (when new-new version of MTrackJ would be released).
+## Import
+Tracks can be imported from [MTrackJ format](http://www.imagescience.org/meijering/software/mtrackj/format/). After the import, it is possible to localize detections using [[Detect Molecules]] command with **Task** option _Fit detected molecules_, it will preserve tracks information and after that it can be exported back to MTrackJ.
 
-**Exports** [[Results table]] after [[Link Particles to Tracks]] module to MTrackJ.  
+## Export
+### ThunderSTORM
+[[Results table]] can be exported to [ThunderSTORM](https://github.com/zitmen/thunderstorm) format. To do that, you need to provide camera parameters (see description [here](https://github.com/zitmen/thunderstorm/wiki/Guidelines-for-the-choice-of-parameters#camera)): 
+![TS export window](http://katpyxa.info/software/DoM/TS_export.png)
 
-**Imports** MTrackJ tracks as "results of detection" and so position of each particle in track can be later fitted using [_Fit detected molecules_](https://github.com/ekatrukha/DoM_Utrecht/wiki/Detect-Molecules#task) task of [[Detect Molecules]].
+### Fairy dust
+[[Results table]] can be exported to [Fairy Dust](https://www.evernote.com/shard/s2/sh/3c25194a-e450-4f2b-840f-c1f31cf12ab9/bd1dcfa87aeedec8) browser-based 3D visualization tool by [Felix Woitzel](https://twitter.com/Flexi23).   
+A running copy of viewer is available [here](http://katpyxa.info/web/pointcloud-loader/).
+
+### MTrackJ
+[[Results table]] after run of [[Link Particles to Tracks]] module can be exported to [MTrackJ](https://imagescience.org/meijering/software/mtrackj/) mdf format.  
+
