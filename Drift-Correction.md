@@ -8,16 +8,19 @@ Here is how it looks like all together:
 
 **Be aware** that for the rendering of intermediate reconstructions, this method automatically picks some values from the last used parameters of [[Reconstruct Image]] menu, shown at the bottom of the parameters window:
 
-![menu view](http://katpyxa.info/software/DoM/DoM_Drift_correction_.png)
+![menu view](http://katpyxa.info/software/DoM/DoM_Drift_correction_v.1.1.6.png)
 
 Method uses following parameters:
 
 ### Pixel size for intermediate reconstruction
 is in nm. Average localization precision in _X_ and _Y_ provided above should get an estimation. Also defines minimum possible shift.
 
-### Window size
-Number of frames used to build one intermediate reconstruction. Total number of frames is split into portions of this size. If anything left, let's say there are 10200 images and window size is 1000, there would be 10 images of 1000 frames and last 200 would use drift values from the last frame. 
+### Batch size
+Number of frames used to build one intermediate reconstruction (one batch). Total number of frames is split into portions of this size. If anything left, let's say there are 10200 images and window size is 1000, there would be 10 images of 1000 frames and last 200 would use drift values from the last frame. 
 To estimate its minimal possible value, pick a number of frames that would give at least crude recognizable picture of structure that is imaged.
+
+### Method
+There are two available methods for now. _Direct CC first batch and all others_ will calculate cross-correlation between first batch (window) and second then third, etc. This method is good for slow small drifts, but relies on a quality of the first batch. _Direct CC consecutive batches_ will look for the shift between first and second, second and third batches, etc. It works better with large drift.
 
 ### Apply correction to Results table
 when checked, modifies X and Y coordinates of [[Results table]] (both in px and nm) with drift corrected values. Otherwise leaves table unchanged.
