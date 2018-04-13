@@ -5,7 +5,7 @@ After [[installation|How to install plugin]] of plugin it will appear in the **A
 
 By clicking on it plugin's main menu with most common tasks will be shown: 
 
-![Main Menu](http://katpyxa.info/software/DoM/DoM_main_menu.v.1.1.5.png)
+![Main Menu](http://katpyxa.info/software/DoM/DoM_main_menu.v.1.1.6.png)
 
 Typical workflow is following: first open your image/movie with single molecules in ImageJ and start with **[[Detect Molecules]]** option. Plugin will detect and fit particles on image and compile results in **[[Results table]]** that will be shown in the end of the detection\analysis.
 
@@ -17,11 +17,13 @@ There is a set of tools to analyze 3D [astigmatism](https://en.wikipedia.org/wik
 
 To register channels of different colors and account for [chromatic aberration](https://en.wikipedia.org/wiki/Chromatic_aberration) on subpixel level, use **[[Chromatic correction]]** submenu. First you would need to [[Make chromatic calibration]], before you can apply it for localized Results [Table correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#table-correction) or raw [Image or stack correction](https://github.com/ekatrukha/DoM_Utrecht/wiki/Chromatic-correction#image-or-stack-correction).
 
-**[[Link Particles to Tracks]]** function will use detection results to construct tracks from particles' localization at different frames. These results can be used to [[load/save your tracks|MTrackJ export import]] in [MTrackJ](http://www.imagescience.org/meijering/software/mtrackj/) plugin format for further editing.
+**[[Link Particles to Tracks]]** function will use detection results to construct tracks from particles' localization at different frames. These results can be used to [[load/save your tracks|Import and Export]] in [MTrackJ](http://www.imagescience.org/meijering/software/mtrackj/) plugin format for further editing.
 
 [[Sort Results]] will sort columns of [[Results table]] in ascending or descending order (I'm surprised ImageJ cannot do it on its own).
 
-Last two menus "Load" and "Save" particles in "old DoM format" intended for reverse compatibility with previous versions of plugin.
+[[Load large Results Table]] option will quickly load [[Results table]] with large number of localization (over 1 million), since native ImageJ _Import Results_ command will occupy too much memory.
+
+[[Import and Export]] menus allow to import/export data from/to [MTrackJ](http://www.imagescience.org/meijering/software/mtrackj/), [ThunderSTORM](https://github.com/zitmen/thunderstorm), [Fairy Dust](https://www.evernote.com/shard/s2/sh/3c25194a-e450-4f2b-840f-c1f31cf12ab9/bd1dcfa87aeedec8) formats.
 
 ***
  Here is list of links to wiki pages with detailed description of main features:
