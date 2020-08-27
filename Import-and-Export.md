@@ -6,7 +6,9 @@ Tracks can be imported from [MTrackJ format](http://www.imagescience.org/meijeri
 
 ## Export
 ### ThunderSTORM
-[[Results table]] can be exported to [ThunderSTORM](https://github.com/zitmen/thunderstorm) format. To do that, you need to provide camera parameters (see description [here](https://github.com/zitmen/thunderstorm/wiki/Guidelines-for-the-choice-of-parameters#camera)): 
+[[Results table]] can be exported to [ThunderSTORM](https://github.com/zitmen/thunderstorm) format. To do that, you need to provide camera parameters (see description [here](https://github.com/zitmen/thunderstorm/wiki/Guidelines-for-the-choice-of-parameters#camera)):   
+
+
 ![TS export window](http://katpyxa.info/software/DoM/TS_export.png)
 
 Data can be exported to cvs files in [ONI Nanoimager](https://oni.bio/nanoimager) format.
