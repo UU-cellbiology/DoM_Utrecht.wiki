@@ -1,6 +1,6 @@
 To use this plugin you would need to install [ImageJ](http://rsbweb.nih.gov/ij/download.html) or [Fiji](http://fiji.sc/) on your computer first.
 
-After installation, the plugin will appear in **Analyze** menu.
+**NB:** after installation, the plugin will appear in **Analyze** menu.
 
 To install the plugin in FIJI:
 
