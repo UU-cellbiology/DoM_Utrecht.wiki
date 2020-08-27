@@ -1,4 +1,7 @@
-## 1.2.0 (coming soon)
+## 1.2.0
+- added option to choose a threshold for detection (measured in SNR);
+- added preview of detected spots in the detection dialog;
+- finished Mavenization of the project;
 - added export/import to [ONI Nanoimager](https://oni.bio/nanoimager) format and import from [ThunderSTORM](https://github.com/zitmen/thunderstorm);
 - added fix for "Load large RT", since now FIJI sometimes skips first numbering column;
 - original pixel size calculation from Results table is rounded to 1 nm;
