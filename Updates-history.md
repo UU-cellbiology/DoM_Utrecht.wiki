@@ -4,7 +4,7 @@
 - finished Mavenization of the project;
 - added export/import to [ONI Nanoimager](https://oni.bio/nanoimager) format and import from [ThunderSTORM](https://github.com/zitmen/thunderstorm);
 - added fix for "Load large RT", since now FIJI sometimes skips first numbering column;
-- original pixel size calculation from Results table is rounded to 1 nm;
+- original pixel size calculation from Results table during Reconstruction is now rounded to 1 nm;
 - changed the way of histogram calculation for detection of image background and noise (on a convoluted image). Instead of 256 bins by default, it used [Freedman-Diaconis rule](https://en.wikipedia.org/wiki/Freedman%E2%80%93Diaconis_rule) to calculate optimal bin number. It should help with detection on images that contain some large bright spot (nucleus, etc);
 - for thresholded spots bigger than typical point size, additional search for local maxima inside is included;
 - added Update site;
