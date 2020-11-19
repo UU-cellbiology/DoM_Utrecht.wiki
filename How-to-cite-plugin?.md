@@ -4,7 +4,7 @@ Therefore there are two ways to do it, depending on a journal policy:
 
 1) You can cite it by providing a direct link to the code, pointing out the version, something like this:
 
-> "_detection and quantification were performed using Detection of Molecules (DoM) plugin v.1.2.1 for ImageJ (https://github.com/ekatrukha/ComDet)._"
+> "_detection and quantification were performed using Detection of Molecules (DoM) plugin v.1.2.1 for ImageJ (https://github.com/ekatrukha/DoM_Utrecht)._"
 
 and specify the parameters range used.
 
