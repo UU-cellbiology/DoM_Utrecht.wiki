@@ -1,3 +1,7 @@
+## 1.2.1
+- for chromatic correction/calibration made initial image registration optional (in the initial menu). The reason is that in case of very regular spacing grid it detects false shifts;
+- fixed ThunderSTORM import bug, thanks to Oystein Ovrebo feedback. 
+
 ## 1.2.0
 - added option to choose a threshold for detection (measured in SNR);
 - added preview of detected spots in the detection dialog;
