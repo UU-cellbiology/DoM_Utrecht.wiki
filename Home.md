@@ -6,6 +6,7 @@
 ### Main pages of Wiki to start with:
 * **[[How to install plugin]]**
 * **[[How to use plugin (Main menu)]]**
+* **[[How to cite plugin?]]**
 
 <br />
 
