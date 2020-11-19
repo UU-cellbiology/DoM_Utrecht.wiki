@@ -1,8 +1,8 @@
-## 1.2.1
+## 1.2.1 (2020.11)
 - for chromatic correction/calibration made initial image registration optional (in the initial menu). The reason is that in case of very regular spacing grid it detects false shifts;
 - fixed ThunderSTORM import bug, thanks to Oystein Ovrebo feedback. 
 
-## 1.2.0
+## 1.2.0 (2020.08)
 - added option to choose a threshold for detection (measured in SNR);
 - added preview of detected spots in the detection dialog;
 - finished Mavenization of the project;
@@ -17,7 +17,7 @@ More feedback from Christophe [@cleterrier](https://github.com/cleterrier)
 - plots sizes displayed for z-calibration are adjusted depending on the screen resolution;
 - exported data to ThunderSTORM/Fairy Dust is written using dot as decimal separator independently on the locale;
 
-## 1.1.6
+## 1.1.6 (2018.04)
 - in chromatic correction "warped" channel is MAX projection now, not default;
 - error in SNR estimation is fixed; 
 - "Sort Results" function updated to work with regular ResultsTable (which sometimes has 'hidden' columns);
@@ -35,48 +35,48 @@ Thanks to Christophe [@cleterrier](https://github.com/cleterrier) following upda
 - added export to [ThunderSTORM](https://github.com/zitmen/thunderstorm) format;
 - added export to [Fairy Dust](https://www.evernote.com/shard/s2/sh/3c25194a-e450-4f2b-840f-c1f31cf12ab9/bd1dcfa87aeedec8) format for web browser based 3D renderer (viewer is available [here](http://katpyxa.info/web/pointcloud-loader/));
 
-## 1.1.5
+## 1.1.5 (2016.09)
 - error for borders of scaled z colorscale fixed;
 - added output of reference points for color correction to results table option;
 - drift correction is FFT based now, no limit on maximum displacement between windows;
 - error for Y_(px) calculation in 'table' mode for color correction is fixed;
  
-## 1.1.4
+## 1.1.4 (2016.09)
 - added chromatic aberration (color) correction. Needs some testing, when done, gonna be major update;
 - zmin and zmax are taken from the Results table, not from stored calibration;
 
-## 1.1.3
+## 1.1.3 (2016.08)
 extensive testing by Christophe [@cleterrier](https://github.com/cleterrier) lead to:
 - fixing 1/2 pixel shift in reporting X and Y localizations;
 - error for translation/average photoactivation rendering sequence;
 - particle detection with SD ~ 1 pixel efficiency; 
 
-## 1.1.2
+## 1.1.2 (2016.08)
 - added calculation of Z-axis localization error;
 - for Z-stack reconstruction points are rendered as 3D Gaussians (normalized);
 
-## 1.1.1
+## 1.1.1 (2016.08)
 - added accounting for X and Y "wobbling" in Z calibration;
 - added "save", "load" and "show" options for Z calibration; 
 
-## 1.1.0
+## 1.1.0 (2016.08)
 - added colorcoded rendering of Z-stacks (max proj and average color);
 - it is accompanied by colorbar showing colorcode;
 - added multiple LUTS loaded from FIJI/ImageJ; 
 - added "Scaled colorcode for depth" option that stretches LUTs according to Z particles distribution; 
 - fixed duplicate fields names to enable call of "Reconstruct Image" from macro;
 
-## 1.0.2
+## 1.0.2 (2016.07)
 - Z-calibration dialog is almost completely re-written;
 - parameters as polynomial degree, zero position and range added to dialog and can be changed;
 - the dialog now works interactively in "non-modal" mode.
 
-## 1.0.1
+## 1.0.1 (2016.07)
 first addition of 3D astigmatism data processing: 
 - added dialog for z-calibration creation and fitting;
 - added rendering of 3D data that only supports "Z-stack" option.
 
-## 1.0.0
+## 1.0.0 (2016.07)
 first release! many internal and external changes:
 - sequence of columns is changed in Results table (reason for version increase), new columns added (errors for SDX,SDY,etc), chi_square is now Rsquared of fit;
 - almost all results now in nm units, not pixels! (localization error, SD, etc) check new columns titles;
@@ -112,7 +112,7 @@ first release! many internal and external changes:
 - another fix in linking of tracks, now indeed the closest detected particle is used (Eugene);
 - another fix in names of fields in "Reconstruction" module (Bas).
 
-## 0.2.0
+## 0.2.0 (2013.05)
 - fixed names of fields and interface of the "Reconstruction" module. Now it is possible to call it correctly from a macro;
 - fixed linking of tracks, especially frame's gaps handling;
 - added export of tracks to [MTrackJ](http://www.imagescience.org/meijering/software/mtrackj/);
