@@ -1,3 +1,7 @@
+## 1.2.2 (2021.04)
+- added "intensity threshold" output to Log file;
+
+
 ## 1.2.1 (2020.11)
 - for chromatic correction/calibration made initial image registration optional (in the initial menu). The reason is that in case of very regular spacing grid it detects false shifts;
 - fixed ThunderSTORM import bug, thanks to Oystein Ovrebo feedback. 
