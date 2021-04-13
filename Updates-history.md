@@ -1,5 +1,6 @@
 ## 1.2.2 (2021.04)
 - added "intensity threshold" output to Log file;
+- corrected array size (xyOrig) transform allocation for chromatic correction. It would not work/throw exception with images which height is larger than the width (thanks to Klara Jansen/Mithila Burute);
 
 
 ## 1.2.1 (2020.11)
