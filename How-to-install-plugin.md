@@ -10,7 +10,7 @@ To install the plugin in FIJI:
 
 To install the plugin manually in ImageJ, download these files:
  
-1. the [latest version of DoM (now 1.2.1)](https://github.com/ekatrukha/DoM_Utrecht/blob/master/release/DoM_-1.2.1.jar?raw=true) **and** 
+1. the [latest version of DoM (now 1.2.2)](https://github.com/ekatrukha/DoM_Utrecht/raw/master/release/DoM_-1.2.2.jar) **and** 
 2. [JAMA library](https://math.nist.gov/javanumerics/jama/Jama-1.0.3.jar)
 
 and copy them to the **plugins** folder of your ImageJ of Fiji (for example, in Windows look for C:\Program Files\ImageJ\plugins).
