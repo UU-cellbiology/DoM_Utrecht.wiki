@@ -1,6 +1,7 @@
 ## 1.2.2 (2021.04)
 - added "intensity threshold" output to Log file;
 - corrected array size (xyOrig) transform allocation for chromatic correction. It would not work/throw exception with images which height is larger than the width (thanks to Klara Jansen/Mithila Burute);
+- for 3D (data with Z) color rendering changed maximum possible intensity value to 99% percentile, to account for possible saturated pixels, thanks to Roderick Tas feedback.
 
 
 ## 1.2.1 (2020.11)
