@@ -6,7 +6,7 @@ To install the plugin in FIJI:
 
 * add https://sites.imagej.net/Ekatrukha/ to the list of update sites, as follows
 * go to Help -> Update and press "Manage update sites" button
-* press "Add update site" button and put the following link there http://sites.imagej.net/Ekatrukha/
+* press "Add update site" button and put the following link there https://sites.imagej.net/Ekatrukha/
 
 To install the plugin manually in ImageJ, download these files:
  
