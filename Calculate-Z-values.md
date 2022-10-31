@@ -1,4 +1,4 @@
-This function will calculate the Z coordinate for the data from [[Results table]] using the current Z-calibration stored in the ImageJ registry. 
+This function will calculate the [Z coordinate](https://github.com/ekatrukha/DoM_Utrecht/wiki/Z-axis-(astigmatism)) for the data from [[Results table]] using the current astigmatic Z-calibration stored in the ImageJ registry. 
 
 Basically, for each row of the table, it will get the fitted values of width **SD_X_(nm)** and height **SD_Y_(nm)**, subtract the second from the first and using the [fitted polynomial](https://github.com/ekatrukha/DoM_Utrecht/wiki/Make-Z-calibration#fit-z-calibration), calculate **Z_(nm)** and **Z_loc_error(nm)** values.
 
