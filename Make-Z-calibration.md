@@ -41,8 +41,20 @@ This dialog performs Z calibration fitting. Upon the start, the following window
 
 The left top plot displays the width and the height of the PSF at each slice (Z position). The bottom left plot shows the subtracted values. This is the data that will be fitted and the fit will be later used to calculate z-coordinate.
 
-Two plots on the right side depict changes in X and Y coordinates along the z-axis and will be used for "XY wobbling" correction.
+Two plots on the right side depict changes in X and Y coordinates along the z-axis and will be used for "XY wobbling" correction. These values will be always fit with the polynomial of 4th degree and it cannot be changed.
 
 The parameters on the top of the dialog specify the fitting range and the position of zero Z. The data from the left bottom plot will be fitted with a [polynomial function](https://en.wikipedia.org/wiki/Polynomial) _**y**_=P(_**x**_) with a degree, specified by the parameter on the top right corner of the dialog (1, 2 or 3).
 
 In spite of the appearance of the bottom left plot, the fitting treats PSF's _(width-height)_ as a polynomial **_x_** coordinate and _Z position_ as a _**y**_ coordinate. Later, at the [[Calculate Z values]] stage, the plugin will put the value of an individual spot _(width-height)_ into the fitted polynomial and get its _Z position_. 
+
+Therefore it is a good idea to limit the fitting range to the monotonous part of the function displayed at the left bottom and exclude (usually) dim and unreliable spots at its sides. The Z zero position is usually chosen at a point where the absolute value of PSF's _(width-height)_ is minimal (it is automatically estimated by the plugin in the initial stage).
+
+To find the fit, you need to press "_Perform Fit_" button and the fitted plots should be displayed together with a standard deviation (well, actually RMS) of difference between the data and the fit. 
+
+![performed fit](https://katpyxa.info/software/DoM/zcal/DoM-z-fit_performed.png)
+
+In case the fit does not look good, one can adjust Z range and zero parameters and press the "_Perform Fit_" button again.
+
+If you are satisfied with the fit, press "_Store calibration_", it will be saved to the ImageJ registry and will become the current active calibration. So whenever you need to calculate Z values, the plugin will not ask you for the calibration, it will just use the one that is currently stored (and it can be only one that is stored). If you restart ImageJ/FIJI (as well as the computer), this calibration will still be there.
+
+Again, you can [save and load calibration](https://github.com/ekatrukha/DoM_Utrecht/wiki/Save-Load-or-Show-Z-calibration) as a text file for reference and future use.
