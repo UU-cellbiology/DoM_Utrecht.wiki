@@ -16,6 +16,7 @@ Major features:
 * **[[Results table]]**
 * **[[Drift correction]]**
 * **[[Chromatic correction]]**
+* **[[Z axis (astigmatism)]]**
 
 <br />
 
