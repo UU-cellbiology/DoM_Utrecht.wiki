@@ -1,3 +1,10 @@
+## 1.2.5 (2022.11)
+- added import of TrackMate tracks;
+- added "Show Tracks" option;
+
+## 1.2.4 (2022.10)
+- added Z-range specification for the 3D reconstructions;
+
 ## 1.2.3 (2022.10)
 - fixed local maximum calculation to more strict;
 
