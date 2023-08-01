@@ -119,7 +119,7 @@ Here is a description of the columns (everything is in nm):
 * (7-8) _X_ and _Y_ coordinates of corresponding points in WARPED channel after rigid translation and B-spline grid transform
 * (9) distance between points (1-2) and (3-4)
 * (10) distance between points (1-2) and (5-6)
-* (10) distance between points (1-2) and (7-8)
+* (11) distance between points (1-2) and (7-8)
 
 in addition, the plugin outputs some results to Log window:
 
