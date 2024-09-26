@@ -1,4 +1,4 @@
-Creates tracks from detected particles/positions by linking them in consecutive frames. Requires [[Results table]] with detections to be opened.
+Creates tracks from [detected particles](https://github.com/UU-cellbiology/DoM_Utrecht/wiki/Detect-Molecules)/positions by linking them in consecutive frames. Requires [[Results table]] with detections to be opened.
 
 ![how menu looks like](http://katpyxa.info/software/DoM/DoM_LinkParticles.png)
 
